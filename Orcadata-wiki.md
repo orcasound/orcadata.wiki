@@ -7,7 +7,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 For resources stored in AWS S3 buckets, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md) for guidance on how to access data.
 
-* Orcasound [Acoustic Sandbox](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (Public S3 bucket)
+* Orcasound [Acoustic Sandbox](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (Public S3 bucket, publicly accessible via the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html))
   * Training data 
     * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
     * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/killer-whales/southern-residents/20190705/orcasound-lab))
