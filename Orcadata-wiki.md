@@ -28,6 +28,7 @@ For resources stored in AWS S3 buckets, see the [Orcasound access.md file](https
 * Val's recent contributions
   * [Preparations for analyzing FLAC files from EC2 instance](https://github.com/orcasound/orcadata/tree/master/WAV_FLACprocessor_Val)
   * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/WAVprocessor_Val/ProcessWAVsForCalls) trained on Ford-Osborne call catalog, deployed to process continuous WAV files from Orcasound Lab
+  * [Classifier output for July 5, 2019, SRKW data set](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/machineLearningFile)
 * Praful and AI on the Beach progress
 * Abhishek and Jesse (Bigg's and humpbacks in AK)
 * Hackathon steps forward with Orcasound guidance or data
