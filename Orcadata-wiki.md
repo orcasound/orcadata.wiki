@@ -17,7 +17,9 @@ For resources stored in AWS S3 buckets, see the [Orcasound access.md file](https
       * [Orcasound archive w/o human narration](http://www.orcasound.net/data/product/biophony/SRKW/call-catalog/no-narration_flac+mp3+ogg+spectrograms/)
       * [Github repository archive](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) FLAC, ogg, mp3 formats
   * Test sets
-    * July 05, 2019 ([1/2 hour of WAV data labeled by Scott with SRKW signal](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/killer-whales/southern-residents/20190705/orcasound-lab) -- "call," specific stereotyped call ID, or "?" to indicate probable but not 100% certain call)
+    * SRKW singals: July 05, 2019 -- 1/2 hour of WAV data from the Orcasound Lab node labeled in Audacity by Scott
+      * [Labels](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/labeled-data/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt) -- with start/end times + label in row N ("call," specific stereotyped call ID, or "?" to indicate probable but not 100% certain call); row N+1 starts with \ and then contains lower and upper frequency bounds
+      * [Audio data](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/labeled-data/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav) -- in WAV format
 * Algorithm deployment guidance
   * For real-time Orcasound data
   * For archived Orcasound data
