@@ -1,6 +1,20 @@
 # Welcome to the orcadata wiki!
 
-This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open-source project](http://www.orcasound.net/support/#hack).
+This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open-source project](http://www.orcasound.net/support/#hack). For the basics of accessing Orcasound raw audio data and metadata, please see the [Orcasound access.md](https://github.com/orcasound/orcadata/edit/master/access.md) file.
+
+## AWS CLI cheat sheet for ML resources ##
+
+Most resources are located within the Orcasound Acoustic Sandbox:
+
+`aws --no-sign-request s3 ls s3://acoustic-sandbox`
+
+The current ML test-set includes:
+
+Labels (annotated by Scott Veirs) --
+`aws --no-sign-request s3 sync s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt  .`
+
+Raw audio data (in WAV format) -- 
+`aws --no-sign-request s3 sync s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav  .`
 
 
 ## Machine learning resources
