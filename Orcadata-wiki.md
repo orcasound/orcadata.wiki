@@ -25,7 +25,7 @@ For accessing all data and resources stored in Orccasound S3 buckets, see the [O
 * Orcasound [Acoustic Sandbox](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (Public S3 bucket, publicly accessible via the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html))
   * Training data 
     * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
-    * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/killer-whales/southern-residents/20190705/orcasound-lab))
+    * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab))
     * July 05, 2019 (S3 objects containing ~1 hr of HLS data each with SRKW signals)
       * To do: list them here...
     * Southern Resident Killer Whale (SRKW) call catalog (John Ford, 1989; supplemented by Rich Osborne)
@@ -33,8 +33,9 @@ For accessing all data and resources stored in Orccasound S3 buckets, see the [O
       * [Github repository archive](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) FLAC, ogg, mp3 formats
   * Test sets
     * SRKW singals: July 05, 2019 -- 1/2 hour of WAV data from the Orcasound Lab node labeled in Audacity by Scott
-      * [Labels](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/labeled-data/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt) -- with start/end times + label in row N ("call," specific stereotyped call ID, or "?" to indicate probable but not 100% certain call); row N+1 starts with \ and then contains lower and upper frequency bounds
-      * [Audio data](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/labeled-data/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav) -- in WAV format
+      * [Labels](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt
+) -- with start/end times + label in row N ("call," specific stereotyped call ID, or "?" to indicate probable but not 100% certain call); row N+1 starts with \ and then contains lower and upper frequency bounds
+      * [Audio data](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav) -- in WAV format
 * Algorithm deployment guidance
   * For real-time Orcasound data
   * For archived Orcasound data
