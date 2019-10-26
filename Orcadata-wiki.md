@@ -1,25 +1,26 @@
 # Welcome to the orcadata wiki!
 
-This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open-source project](http://www.orcasound.net/support/#hack). For the basics of accessing Orcasound raw audio data and metadata, please see the [Orcasound access.md](https://github.com/orcasound/orcadata/edit/master/access.md) file.
+This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open-source project](http://www.orcasound.net/support/#hack). 
 
 ## AWS CLI cheat sheet for ML resources ##
 
-Most resources are located within the Orcasound Acoustic Sandbox:
+Most resources are located within the Orcasound Acoustic Sandbox. Since you can't use a web browser to explore the Orcasound S3 resources (without an AIM role), here are some AWS CLI short-cuts for initial interactions and contributions -- like hacking for a day:
 
 `aws --no-sign-request s3 ls s3://acoustic-sandbox`
 
-The current ML test-set includes:
+Access the current ML test-set:
 
 Labels (annotated by Scott Veirs) --
+
 `aws --no-sign-request s3 sync s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt  .`
 
 Raw audio data (in WAV format) -- 
+
 `aws --no-sign-request s3 sync s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav  .`
 
+For accessing all resources stored in AWS S3 buckets, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md) for guidance on how to access data.
 
 ## Machine learning resources
-
-For resources stored in AWS S3 buckets, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md) for guidance on how to access data.
 
 * Orcasound [Acoustic Sandbox](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (Public S3 bucket, publicly accessible via the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html))
   * Training data 
