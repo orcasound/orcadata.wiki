@@ -1,0 +1,24 @@
+## AWS CLI cheat sheet for ML resources ##
+
+Most resources are located within the Orcasound Acoustic Sandbox bucket on AWS S3. Since you can't use a web browser to explore the Orcasound S3 resources (without an AIM role), here are some AWS CLI short-cuts for initial interactions and contributions -- like hacking for a day:
+
+`aws --no-sign-request s3 ls s3://acoustic-sandbox`
+
+Access the current ML test-set:
+
+Labels (annotated by Scott Veirs) --
+
+`aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt .`
+
+Raw audio data (in WAV format) -- 
+
+`aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav .`
+
+For accessing all data and resources stored in Orccasound S3 buckets, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md).
+
+
+
+
+
+
+
