@@ -4,9 +4,9 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (2019)
 
-* Nov: Planning hackathons at Microsoft and Democracy Lab; presenting Orcasound at Canadian deep learning and bioacoustic metadata workshops
-* Oct: Organizing train/test data with Orcasound members, data, and Microsoft labeling tool (Pod.Cast)
-* Sep: Submitted UW-led ML proposal to Leonardo Dicaprio Foundation + Microsoft "Innovation Grant"
-* Aug: Launched beta-testing of Orcasound with "I hear something" button for human listeners
+* Nov: Hackathons at Microsoft (11/7), UW (11/16), and DemocracyLab (11/23); Orcasound presents at Canadian deep learning and bioacoustic metadata workshops (11/19-22)
+* Oct: Organize train/test data with Orcasound members, data, and Microsoft labeling tool (Pod.Cast)
+* Sep: Submit UW-led ML proposal to Leonardo Dicaprio Foundation + Microsoft "Innovation Grant"
+* Aug: Launch beta-testing of Orcasound UI with "I hear something" button for human listeners
 
 For more details, see the growing [list of documentation pages for each Orcasound machine learning effort](https://github.com/orcasound/orcadata/wiki/Orca-ML-teams-&-pages).
