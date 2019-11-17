@@ -10,12 +10,22 @@
       * [Orcasound archive w/o human narration](http://www.orcasound.net/data/product/biophony/SRKW/call-catalog/no-narration_flac+mp3+ogg+spectrograms/)
       * [Github repository archive](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) FLAC, ogg, mp3 formats
   * Test sets
-    * SRKW singals: July 05, 2019 -- 1/2 hour of WAV data from the Orcasound Lab node labeled in Audacity by Scott
-      * [Labels](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt
+    * SRKW calls (mostly J pod?):
+      * High signal:noise ratio
+        * 27 Sep 2017 -- 1/2? hour of data from the Orcasound Lab node
+        * Labeled first in Pod.Cast by Scott, Akash, and Prakruti
+        * Labels verified by Scott in Audacity
+      * Intermediate signal:noise ratio
+        * 05 Jul 2019 -- 1/2 hour of data from the Orcasound Lab node labeled in Audacity by Scott
+          * [Labels](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_labels.txt
 ) -- with start/end times + label in row N ("call," specific stereotyped call ID, or "?" to indicate probable but not 100% certain call); row N+1 starts with \ and then contains lower and upper frequency bounds
-      * [Audio data](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav) -- in WAV format
-* Algorithm deployment guidance
-  * For real-time Orcasound data
+          * [Audio data](https://acoustic-sandbox.s3-us-west-2.amazonaws.com/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav) -- in WAV format
+      * Low signal:noise ratio
+        * 14 Nov 2019 -- 2.5 hours of data from the Port Townsend node labeled in Audacity by Scott
+          * Labels
+          * Audio data
+* Algorithm deployment guidance 
+  * For real-time Orcasound data (put this in Orcasite repository?)
   * For archived Orcasound data
 
 
