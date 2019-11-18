@@ -1,8 +1,8 @@
 # Data Archives
 
-There are currently available labelled data archives, prepared via the Pod.Cast system. For each set, candidates for annotation were generated from unlabelled data by running an existing classifier with a high-recall threshold. 
+These are currently available labelled data archives, prepared via the Pod.Cast system. For each set, candidates for annotation were identified from unlabelled data by running an existing classifier with a high-recall threshold. 
 
-For details on dataset and download instructions see links below. For details on the data format and usage instructions see [Data format](#DataFormat).  
+For details on dataset and download instructions see links below. For details on the data format and usage instructions see [Data format](#DataFormat). The data is in raw WAV format and not split into windows/spectrograms etc.  
 
 ## Training/dev data:
 * [WHOIS09222019_PodCastRound1](#WHOIS_PodCastRound1) (~6hrs, open data source)
@@ -23,8 +23,7 @@ This consists of:
     * Remaining unlabelled tapes were labelled with the Pod.Cast system (by a combination of Nithya, Prakruti, Akash, Scott). A preliminary classifier, tuned for high recall (trained on "all cuts" + corresponding master tapes) was used to generate candidates. 
 * All wav files included are downsampled to 20kHz, due to large amount of "all cuts" having this sampling rate. 
 
-With the first round of annotations added in, this is totally ~6hrs of labelled data i.e. 40% more! 
-For a 2.45s window size this is ~8.8k examples with a roughly 60/40 split of negative/positive. 
+With the first round of annotations added in, this is totally ~6hrs of labelled data i.e. 40% more! with a roughly 60/40 distribution of negative/positive. (if split into 2.45s windows ~8.8k examples)
 
 > Download with this command: `aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/detection/train/WHOIS09222019_PodCastRound1.tar.gz [DESTINATION]`
 
@@ -32,7 +31,7 @@ For a 2.45s window size this is ~8.8k examples with a roughly 60/40 split of neg
 
 This consists of recordings from the [OrcasoundLab](https://www.orcasound.net/portfolio/orcasound-lab-hydrophone) hydrophone node on July 5th, 2019. This was the first time SRKWs were heard on Orcasound hydrophone nodes this summer.
 
-* The dataset comprises approximately 1.2hrs totally or (~1700) windows of 2.45s used by the Pod.Cast baseline model 
+* The dataset comprises approximately 1.2hrs with a roughly 75/25 distribution of positive/negative (if split into 2.45s windows, ~1700 examples)  
 * This is divided into train/dev with an (85/15) split based on source wavfiles, so there's no overlap  
 * The wavfiles are downsampled to 20KHz to keep consistency with the WHOIS data source. Higher resolution audio may be generated in later rounds 
 * These were labelled by a combination of (Scott, Akash) via the Pod.Cast system 
