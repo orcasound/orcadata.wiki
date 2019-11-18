@@ -1,20 +1,20 @@
 # Data Archives
 
-There are currently available labelled data archives, prepared via the Pod.Cast system. For each set, candidates for annotation are generated from unlabelled data by running an existing classifier with a high-recall threshold. 
+There are currently available labelled data archives, prepared via the Pod.Cast system. For each set, candidates for annotation were generated from unlabelled data by running an existing classifier with a high-recall threshold. 
 
 For details on dataset and download instructions see links below. For details on the data format and usage instructions see [Data format](#DataFormat).  
 
 ## Training/dev data:
-* [WHOIS09222019_PodCastRound1](##WHOIS_PodCastRound1) (~6hrs, open data source)
-* [OrcasoundLab07052019_PodCastRound2](##OrcasoundLab07052019_PodCastRound2) (~1.2hrs, live hydrophone data)
+* [WHOIS09222019_PodCastRound1](#WHOIS_PodCastRound1) (~6hrs, open data source)
+* [OrcasoundLab07052019_PodCastRound2](#OrcasoundLab07052019_PodCastRound2) (~1.2hrs, live hydrophone data)
 
 ## Test sets:
-* [OrcasoundLab07052019_Test](##OrcasoundLab07052019_Test) (~30min, good SNR conditions)
+* [OrcasoundLab07052019_Test](#OrcasoundLab07052019_Test) (~30min, good SNR conditions)
 
 
 # Dataset details
 
-## WHOIS_PodCastRound1:
+## WHOIS_PodCastRound1
 
 This consists of:
 * Killer whale ["all cuts"](https://whoicf2.whoi.edu/science/B/whalesounds/fullCuts.cfm?SP=BE7A&YR=-1) scraped from the WHOIS archive. These are ~1-5s clips that contain calls, considered positive examples. There's also some metadata that's scraped and used to join with the tapes below. 
@@ -28,7 +28,7 @@ For a 2.45s window size this is ~8.8k examples with a roughly 60/40 split of neg
 
 > Download with this command: `aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/detection/train/WHOIS09222019_PodCastRound1.tar.gz [DESTINATION]`
 
-## OrcasoundLab07052019_PodCastRound2:
+## OrcasoundLab07052019_PodCastRound2
 
 This consists of recordings from the [OrcasoundLab](https://www.orcasound.net/portfolio/orcasound-lab-hydrophone) hydrophone node on July 5th, 2019. This was the first time SRKWs were heard on Orcasound hydrophone nodes this summer.
 
@@ -59,7 +59,9 @@ Standard dataset format understood by the `AudioFileDataset` class consists of:
 * A directory containing all the wav files pointed to by `wav_filename` 
 * Precomputed mean, invstd .txt files for 64dim mel filterbank features used by the current classifier version on Pod.Cast (see src.params for details)
 
-The TSV file only contains entries for the positive segments in a given `wav_filename`. All the remaining segments in each `wav_filename` are automatically split up into windows assumed as negative by the `AudioFileDataset` class. 
+The TSV file only contains entries for the positive segments in a given `wav_filename`. There is a single tiny-duration (0/0.01s) entry to indicate a `wav_filename` containing only negative examples. 
+
+For each `wav_filename` tiny segments are dropped, and remaining time segments are automatically split up into windows assumed as negative by the `AudioFileDataset` class. 
 
 > Note if you are contributing data:
 > * If you think there's not enough recall in the labels for a wav file, better to chop up and keep only the positive segments as separate wav files. 
