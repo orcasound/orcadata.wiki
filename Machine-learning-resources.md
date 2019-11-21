@@ -37,7 +37,7 @@
 
 
 ## Machine learning efforts and accomplishments:
-* [Erika's talk] (https://youtu.be/K0vmU_Jf3f4)(ML4All: Apr 29, 2019)
+* [Erika's talk](https://www.youtube.com/watch?v=K0vmU_Jf3f4) (ML4All: Apr 29, 2019)
 * Val's recent contributions
   * [Preparations for analyzing FLAC files from EC2 instance](https://github.com/orcasound/orcadata/tree/master/WAV_FLACprocessor_Val)
   * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/WAVprocessor_Val/ProcessWAVsForCalls) trained on Ford-Osborne call catalog, deployed to process continuous WAV files from Orcasound Lab
