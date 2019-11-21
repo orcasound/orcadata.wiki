@@ -45,7 +45,8 @@
 * Praful and AI on the Beach progress
 * Abhishek and Jesse (Bigg's and humpbacks in AK)
 * Hackathon steps forward with Orcasound guidance or data
-  * UW hack days
+  * UW ocean data hack days (Valentina, Shima, Erica, +WhaleDr group)
+    * Nov 20, 2019 Ocean acoustic data hack day
     * Jan 2019 SRKW RSN OR shelf search day
   * Democracy lab hackathon ML groups
     * Fall, 2018 hackathons
@@ -53,14 +54,19 @@
     * Winter-Spring, 2019 hackathons
     * July, 2019: [UW+ group's Github workspace]((https://github.com/orcasound/orcadata/tree/master/hackathonJuly27) for the Summer Solve-a-thon
   * Microsoft 2019 hackathon contributions
-    * Akash group
-    * Chris group
+    * Pod.Cast group (see wiki page)
+    * OrcaHello group
       * [Ilya's contribution](https://github.com/Ilya-Muromets/OrcaML)
+  * UW grad students
+    * Oct 26 (Jennifer, John, Wai Sing, Yuhao, Scott)
+    * Nov 16 (Jennifer, John, Wai Sing, Akash, Prakruti, Scott)
 * ONC SRKW ML activities
 * DFO/Google SRKW ML activities
 
 
 ## Short descriptions of your contributions to the Orcadata repository:
+
+You may also create page for more details regarding your classifier, data labeling efforts, etc...
 
 ## Links to other bioacoustic and/or ML resources or algorithms that Orcasound might leverage
 * [Mobysound](https://www.mobysound.org/) (Un/annotated data with signals from pinnipeds, mysticetes, and odontocetes [but not killer whales!])
