@@ -1,6 +1,8 @@
 ## Machine learning resources
 
-* Orcasound [Acoustic Sandbox](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (Public S3 bucket, publicly accessible via the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html))
+NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
+
+* Orcasound [Acoustic Sandbox](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (Public S3 bucket)
   * Training data 
     * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
     * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab))
