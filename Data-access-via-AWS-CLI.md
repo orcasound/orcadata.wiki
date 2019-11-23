@@ -13,7 +13,7 @@ Labels (annotated by Scott Veirs) --
 
 Raw audio data (in WAV format) -- 
 
-`aws --no-sign-request s3 cp s3://acoustic-sandbox/2019-Orcasound-examples/20190921_185526-191326_OrcasoundLab-KL-Nbound.ogg .`
+`aws --no-sign-request s3 cp s3://acoustic-sandbox/orcasounds/call-examples.mp3 .`
 
 For accessing all data and resources stored in Orccasound S3 buckets, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md).
 
