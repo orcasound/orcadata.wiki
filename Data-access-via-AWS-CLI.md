@@ -8,11 +8,12 @@ Access the current ML test-set:
 
 Labels (annotated by Scott Veirs) --
 
-`aws --no-sign-request s3 cp s3://acoustic-sandbox/2019-Orcasound-examples/20190921_185526-191326_OrcasoundLab-KL-Nbound.ogg .`
+`aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/test-only/OS_7_05_2019_08_24_00_labels.txt .`
+
 
 Raw audio data (in WAV format) -- 
 
-`aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/OS_7_05_2019_08_24_00_.wav .`
+`aws --no-sign-request s3 cp s3://acoustic-sandbox/2019-Orcasound-examples/20190921_185526-191326_OrcasoundLab-KL-Nbound.ogg .`
 
 For accessing all data and resources stored in Orccasound S3 buckets, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md).
 
