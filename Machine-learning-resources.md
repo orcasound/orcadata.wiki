@@ -55,7 +55,8 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * Fall, 2018 hackathons
       * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/classification) - trained on [Ford-Osborne call catalog](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) samples; implemented with [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis.git)
     * Winter-Spring, 2019 hackathons
-    * July, 2019: [UW+ group's Github workspace]((https://github.com/orcasound/orcadata/tree/master/hackathonJuly27) for the Summer Solve-a-thon
+    * July, 2019: [UW+ group's Github workspace] ((https://github.com/orcasound/orcadata/tree/master/hackathonJuly27) for the Summer Solve-a-thon
+    * Dec & Jan hackathons: Subarno-led ML (all orca signals)
   * Microsoft 2019 hackathon contributions
     * Pod.Cast group (see wiki page)
     * OrcaHello group
@@ -64,7 +65,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * [Orcadata working directory](https://github.com/orcasound/orcadata/tree/master/hackathonJuly27)
     * Oct 26 (Jennifer, John, Wai Sing, Yuhao, Scott)
     * Nov 16 (Jennifer, John, Wai Sing, Akash, Prakruti, Scott)
-
+    * Winter 2020 hack day?
 * ONC SRKW ML activities
 * DFO/Google SRKW ML activities
 
