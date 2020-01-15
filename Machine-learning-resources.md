@@ -64,6 +64,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * [Orcadata working directory](https://github.com/orcasound/orcadata/tree/master/hackathonJuly27)
     * Oct 26 (Jennifer, John, Wai Sing, Yuhao, Scott)
     * Nov 16 (Jennifer, John, Wai Sing, Akash, Prakruti, Scott)
+
 * ONC SRKW ML activities
 * DFO/Google SRKW ML activities
 
