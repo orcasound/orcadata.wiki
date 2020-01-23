@@ -1,6 +1,6 @@
 # Welcome to the orcadata wiki!
 
-This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: [machine learning resources](https://github.com/orcasound/orcadata/wiki/Machine-learning-resources related to orcas) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams.
+This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: [machine learning resources related to orcas](https://github.com/orcasound/orcadata/wiki/Machine-learning-resources) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams.
 
 ## Most-recent progress (2020, 2019)
 **2020**
