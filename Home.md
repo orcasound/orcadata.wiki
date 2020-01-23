@@ -2,8 +2,13 @@
 
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: [machine learning resources](https://github.com/orcasound/orcadata/wiki/Machine-learning-resources) and [data access](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI).
 
-## Most-recent progress (2019)
+## Most-recent progress (2020, 2019)
+**2020**
+* Mar: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hacky-St.-Patrick's-Day ([3/14](https://www.eventbrite.com/e/st-hack-tricks-day-tickets-83849067819), Orcasound)
+* Feb: Microsoft Hackathon (2/29, Pod.Cast + Orca Hello)
+* Jan: Hackathons at Democracy Lab (1/11, Orcasound) and Microsoft (1/25, Pod.Cast + Orca Hello)
 
+**2019**
 * Nov: Hackathons at Microsoft (11/7), UW (11/16), and DemocracyLab (11/23); Orcasound presents at Canadian deep learning and bioacoustic metadata workshops (11/19-22)
 * Oct: Organize train/test data with Orcasound members, data, and Microsoft labeling tool (Pod.Cast)
 * Sep: Submit UW-led ML proposal to Leonardo Dicaprio Foundation + Microsoft "Innovation Grant"
