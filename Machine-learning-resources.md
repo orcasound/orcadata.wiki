@@ -46,7 +46,9 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/WAVprocessor_Val/ProcessWAVsForCalls) trained on Ford-Osborne call catalog, deployed to process continuous WAV files from Orcasound Lab
   * [Classifier output for July 5, 2019, SRKW data set](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/machineLearningFile)
 * Praful and AI on the Beach progress
-* Abhishek and Jesse (Bigg's and humpbacks in AK)
+* Abhishek and Jesse (Bigg's killer whales & humpbacks in AK)
+  * [OrcaCNN data](https://github.com/axiom-data-science/OrcaCNN-data) - data samples & student recruitment
+  * [OrcaCNN project](https://github.com/axiom-data-science/OrcaCNN) - working repository
 * Hackathon steps forward with Orcasound guidance or data
   * UW ocean data hack days (Valentina, Shima, Erica, +WhaleDr group)
     * Nov 20, 2019 Ocean acoustic data hack day
@@ -83,7 +85,6 @@ You may also create page for more details regarding your classifier, data labeli
     * [Number of speakers](https://jotengine.com/puzzle-task?puzzle_type=sad) 
     * [Audio split](https://jotengine.com/puzzle-task?puzzle_type=split)
   * [whaledr.](https://whale-dr.firebaseapp.com/#/)
-
 
 ## Good precedents in building synergy between human and machine learning, especially with real-time audio data
 * [Birdnet](https://birdnet.cornell.edu/live/)  - live bird call sound and classifier (browser-based, works best in Firefox, not Chrome)
