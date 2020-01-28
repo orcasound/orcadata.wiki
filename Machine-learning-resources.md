@@ -43,14 +43,19 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 
 ## Machine learning efforts and accomplishments:
 * [Erika's talk](https://www.youtube.com/watch?v=K0vmU_Jf3f4) (ML4All: Apr 29, 2019)
+  * "ML models overfit to the training set and are unable to generalize to other sources of data..."
+  * We need users to help us label data by adding markers of orca sounds to the stream or archived files.
 * Val's recent contributions
   * [Preparations for analyzing FLAC files from EC2 instance](https://github.com/orcasound/orcadata/tree/master/WAV_FLACprocessor_Val)
   * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/WAVprocessor_Val/ProcessWAVsForCalls) trained on Ford-Osborne call catalog, deployed to process continuous WAV files from Orcasound Lab
   * [Classifier output for July 5, 2019, SRKW data set](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/machineLearningFile)
 * Praful and AI on the Beach progress
-* Abhishek and Jesse (Bigg's killer whales & humpbacks in AK)
+* Abhishek and Jesse (Bigg's & resident killer whales in AK... & humpbacks)
   * [OrcaCNN data](https://github.com/axiom-data-science/OrcaCNN-data) - data samples & student recruitment
   * [OrcaCNN project](https://github.com/axiom-data-science/OrcaCNN) - working repository
+  * [AK orca descriptions](http://www.whalesalaska.org/killer-whales-southern-alaska.htm)
+  * 300 field recordings with pod ID from the Gulf of Alaska collected by [Dan Olsen of North Gulf Oceanic Society ](http://www.whalesalaska.org/team.htm) in Homer
+  * Pod-specific call catalog available for pod inference
 * Hackathon steps forward with Orcasound guidance or data
   * UW ocean data hack days (Valentina, Shima, Erica, +WhaleDr group)
     * Nov 20, 2019 Ocean acoustic data hack day
