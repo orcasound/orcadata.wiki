@@ -56,6 +56,8 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * [AK orca descriptions](http://www.whalesalaska.org/killer-whales-southern-alaska.htm)
   * 300 field recordings with pod ID from the Gulf of Alaska collected by [Dan Olsen of North Gulf Oceanic Society ](http://www.whalesalaska.org/team.htm) in Homer
   * Pod-specific call catalog available for pod inference
+  * Dan's main goal: improve autodetection of killer whales vs humpbacks vs boat noise, improving on PAMGUARD results
+  * 2ndary goals: distinguish ecotype; find all occurrences of 1 specific call type from 1 pod.
 * Hackathon steps forward with Orcasound guidance or data
   * UW ocean data hack days (Valentina, Shima, Erica, +WhaleDr group)
     * Nov 20, 2019 Ocean acoustic data hack day
