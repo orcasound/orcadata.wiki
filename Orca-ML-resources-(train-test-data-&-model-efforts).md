@@ -1,4 +1,6 @@
-## Orca-specific Machine learning resources (train/test data & model efforts)
+## Orca-specific training & testing data sets
+
+This section contains Orcasound data sets aimed at training and testing machine learning models that detect or classify the signals of Southern Resident Killer Whales. The primary focus is on binary classification of any SRKW calls (yes/no), but labels may also indicate call type, or whistles, or clicks. 
 
 NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 
