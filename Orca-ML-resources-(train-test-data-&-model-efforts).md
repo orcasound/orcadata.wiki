@@ -1,4 +1,4 @@
-## Machine learning resources
+## Orca-specific Machine learning resources (train/test data & model efforts)
 
 NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
 
