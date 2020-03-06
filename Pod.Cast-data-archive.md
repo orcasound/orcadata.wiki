@@ -41,7 +41,7 @@ This consists of recordings from the [OrcasoundLab](https://www.orcasound.net/po
 ## OrcasoundLab07052019_Test:
 
 A test set (do not use for training!) labelled in Audacity by Scott. This is 1/2 hour of WAV data from the Orcasound Lab node on July 05, 2019. 
-* This is [this raw data from Scott](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab), put into the standardized format above. The additional "tag" column in the TSV contains exact label ("call","?", etc.), though for now everything is considered as positive. Frequency bands are omitted. (more details on [Orcadata-wiki](wiki/Orcadata-wiki))
+* This is [this raw data from Scott](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab), put into the standardized format above. The additional "tag" column in the TSV contains exact label ("call","?", etc.), though for now everything is considered as positive. Frequency bands are omitted. (more details on [Orcadata-wiki](wiki))
 
 > Download with this command: `aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/detection/test/OS_SVeirs_07_05_2019_08_24_00.tar.gz [DESTINATION]`
 
