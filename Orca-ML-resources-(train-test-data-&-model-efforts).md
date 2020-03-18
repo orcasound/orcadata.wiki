@@ -51,7 +51,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/WAVprocessor_Val/ProcessWAVsForCalls) trained on Ford-Osborne call catalog, deployed to process continuous WAV files from Orcasound Lab
   * [Classifier output for July 5, 2019, SRKW data set](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/machineLearningFile)
 * Praful and AI on the Beach progress
-* Abhishek and Jesse (Bigg's & resident killer whales in AK... & humpbacks)
+* Abhishek and Jesse (Google 2019 Summer of Code project on Bigg's & Alaskan resident killer whales... & humpbacks)
   * [OrcaCNN data](https://github.com/axiom-data-science/OrcaCNN-data) - data samples & student recruitment
   * [OrcaCNN project](https://github.com/axiom-data-science/OrcaCNN) - working repository
   * [AK orca descriptions](http://www.whalesalaska.org/killer-whales-southern-alaska.htm)
@@ -62,24 +62,24 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 * Hackathon steps forward with Orcasound guidance or data
   * UW ocean data hack days (Valentina, Shima, Erica, +WhaleDr group)
     * Nov 20, 2019 Ocean acoustic data hack day
-    * Jan 2019 SRKW RSN OR shelf search day
+    * Jan 2019 SRKW RSN Oregon shelf search day
   * Democracy lab hackathon ML groups
     * Fall, 2018 hackathons
       * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/classification) - trained on [Ford-Osborne call catalog](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) samples; implemented with [pyAudioAnalysis](https://github.com/tyiannak/pyAudioAnalysis.git)
     * Winter-Spring, 2019 hackathons
-    * July, 2019: [UW+ group's Github workspace] ((https://github.com/orcasound/orcadata/tree/master/hackathonJuly27) for the Summer Solve-a-thon
+    * July, 2019: [UW+ group's Github workspace] (https://github.com/orcasound/orcadata/tree/master/hackathonJuly27) for the Summer Solve-a-thon
     * Dec & Jan hackathons: Subarno-led ML (all orca signals)
-  * Microsoft 2019 hackathon contributions
-    * Pod.Cast group (see [wiki page](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive))
-    * OrcaHello group
+  * Microsoft 2019-2020 hackathon contributions
+    * Pod.Cast group (see [Pod.Cast wiki page](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive))
+    * OrcaHello group (with David Bain of Orca Conservancy)
       * [Ilya's contribution](https://github.com/Ilya-Muromets/OrcaML)
   * UW grad students
     * [Orcadata working directory](https://github.com/orcasound/orcadata/tree/master/hackathonJuly27)
-    * Oct 26 (Jennifer, John, Wai Sing, Yuhao, Scott)
-    * Nov 16 (Jennifer, John, Wai Sing, Akash, Prakruti, Scott)
+    * Oct 26, 2019 (Jennifer, John, Wai Sing, Yuhao, Scott)
+    * Nov 16, 2019 (Jennifer, John, Wai Sing, Akash, Prakruti, Scott)
     * Winter 2020 hack day?
-* ONC SRKW ML activities
-* DFO/Google SRKW ML activities
+* ONC SRKW ML activities (Kristen Kanes plans to publish KW training data set via Science Data in 2020)
+* DFO/Google SRKW ML activities (internal, closed-source as of 3/2020)
 
 
 ## Short descriptions of your contributions to the Orcadata repository:
