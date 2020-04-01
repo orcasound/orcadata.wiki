@@ -4,7 +4,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (2020, 2019)
 **2020**
-* Mar: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hacky-St.-Patrick's-Day ([3/14](https://www.eventbrite.com/e/st-hack-tricks-day-tickets-83849067819), Orcasound)
+* Mar: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hacky-St.-Patrick's-Day ([3/14](https://www.eventbrite.com/e/st-hack-tricks-day-tickets-83849067819), Orcasound); Microsoft remote-only hackathon [3/28]
 * Feb: Microsoft Hackathon (2/29, Pod.Cast + Orca Hello)
 * Jan: Hackathons at Democracy Lab (1/11, Orcasound) and Microsoft (1/25, Pod.Cast + Orca Hello)
 
