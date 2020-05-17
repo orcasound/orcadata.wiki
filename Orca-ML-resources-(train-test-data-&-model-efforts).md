@@ -78,8 +78,13 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * Oct 26, 2019 (Jennifer, John, Wai Sing, Yuhao, Scott)
     * Nov 16, 2019 (Jennifer, John, Wai Sing, Akash, Prakruti, Scott)
     * Winter 2020 hack day?
-* ONC SRKW ML activities (Kristen Kanes plans to publish KW training data set via Science Data in 2020)
-* DFO/Google SRKW ML activities (internal, closed-source as of 3/2020)
+* Canadian SRKW ML efforts 
+  * Ocean Network Canada (ONC)
+    * 2020: Kristen Kanes plans to publish KW training data set via Science Data
+    * SRKW call category standardization work group may begin to meet quarterly in 2020
+  * Department of Fisheries and Oceans (DFO)
+    * 2019 DFO/Google/Rainforest Connection SRKW ML activities (internal, closed-source with Rainforest Connection as of 3/2020)
+    * 2020 DFO/Meridian ML activities (planned, open-source)
 
 
 ## Short descriptions of your contributions to the Orcadata repository:
