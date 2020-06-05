@@ -1,3 +1,9 @@
+Note: this page currently has two main sections!
+1. A working outline of open training and testing data sets relevant to orca signals (mainly pulsed calls of SRKWs)
+2. A list of efforts to develop open machine learning models related to orca signals
+
+And then there are some catch-all sections with other resources at the bottom...
+
 ## Orca-specific training & testing data sets
 
 This section contains Orcasound data sets aimed at training and testing machine learning models that detect or classify the signals of Southern Resident Killer Whales. The primary focus is on binary classification of any SRKW calls (yes/no), but labels may also indicate call type, or whistles, or clicks. 
@@ -37,13 +43,11 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 
 * Prospects for additional Orcasound training & testing data: [Current listener log, 2020](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
 
-* Algorithm deployment guidance 
-  * For real-time Orcasound data (put this in Orcasite repository?)
-  * For archived Orcasound data
-
 
 ## Machine learning efforts and accomplishments:
-* [Erika's talk](https://www.youtube.com/watch?v=K0vmU_Jf3f4) (ML4All: Apr 29, 2019)
+A roughly-chronological list of open efforts to develop orca-related machine learning algorithms
+
+* [Erika's talk](https://www.youtube.com/watch?v=K0vmU_Jf3f4) (fall 2018 start; ML4All: Apr 29, 2019)
   * "ML models overfit to the training set and are unable to generalize to other sources of data..."
   * We need users to help us label data by adding markers of orca sounds to the stream or archived files.
 * Val's recent contributions
@@ -69,7 +73,9 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * July, 2019: [UW+ group's Github workspace] (https://github.com/orcasound/orcadata/tree/master/hackathonJuly27) for the Summer Solve-a-thon
     * Dec & Jan hackathons: Subarno-led ML (all orca signals)
   * Microsoft 2019-2020 hackathon contributions
-    * Pod.Cast group (see [Pod.Cast wiki page](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive))
+    * Pod.Cast group
+      * [Pod.Cast wiki page](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive))
+      * [orcalabel-podcast Github repo](https://github.com/orcasound/orcalabel-podcast)
     * OrcaHello group (with David Bain of Orca Conservancy)
       * [Ilya's contribution](https://github.com/Ilya-Muromets/OrcaML)
   * UW grad students
@@ -108,3 +114,7 @@ You may also create page for more details regarding your classifier, data labeli
 ## Good precedents in building synergy between human and machine learning, especially with real-time audio data
 * [Birdnet](https://birdnet.cornell.edu/live/)  - live bird call sound and classifier (browser-based, works best in Firefox, not Chrome)
 * [Listen to the Deep](http://www.listentothedeep.com/acoustics/index.html) (LIDO) - real-time underwater sound & spectrogram with ML classifiers (Flash-based)
+
+## Algorithm deployment guidance 
+* For real-time Orcasound data (link to TBD guidance in Orcasite repository?)
+* For archived Orcasound data (link to GSoC repo?)
