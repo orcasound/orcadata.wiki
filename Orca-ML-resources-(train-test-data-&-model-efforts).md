@@ -85,6 +85,8 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * Department of Fisheries and Oceans (DFO)
     * 2019 DFO/Google/Rainforest Connection SRKW ML activities (internal, closed-source with Rainforest Connection as of 3/2020)
     * 2020 DFO/Meridian ML activities (planned, open-source)
+* Historic (possibly relevant)
+  * [EcoAcoustics](http://www.ecosoundbioacoustics.com/) (Tina Yack in CA) web site mentions "Development of an Acoustic Killer Whale Ecotype Classifier"
 
 
 ## Short descriptions of your contributions to the Orcadata repository:
