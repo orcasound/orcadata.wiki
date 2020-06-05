@@ -50,7 +50,6 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * [Preparations for analyzing FLAC files from EC2 instance](https://github.com/orcasound/orcadata/tree/master/WAV_FLACprocessor_Val)
   * [SRKW call classifier](https://github.com/orcasound/orcadata/tree/master/WAVprocessor_Val/ProcessWAVsForCalls) trained on Ford-Osborne call catalog, deployed to process continuous WAV files from Orcasound Lab
   * [Classifier output for July 5, 2019, SRKW data set](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/machineLearningFile)
-* Praful and AI on the Beach progress
 * Abhishek and Jesse (Google 2019 Summer of Code project on Bigg's & Alaskan resident killer whales... & humpbacks)
   * [OrcaCNN data](https://github.com/axiom-data-science/OrcaCNN-data) - data samples & student recruitment
   * [OrcaCNN project](https://github.com/axiom-data-science/OrcaCNN) - working repository
@@ -85,7 +84,10 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * Department of Fisheries and Oceans (DFO)
     * 2019 DFO/Google/Rainforest Connection SRKW ML activities (internal, closed-source with Rainforest Connection as of 3/2020)
     * 2020 DFO/Meridian ML activities (planned, open-source)
-* Historic (possibly relevant)
+* Other
+  * Praful and AI on the Beach (CA)
+    * [MeetUp](https://www.meetup.com/AI-on-the-Beach)
+    * [Github](https://github.com/aionthebeach)
   * [EcoAcoustics](http://www.ecosoundbioacoustics.com/) (Tina Yack in CA) web site mentions "Development of an Acoustic Killer Whale Ecotype Classifier"
 
 
