@@ -41,7 +41,9 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
           * Audio data
           * Metadata
 
-* Prospects for additional Orcasound training & testing data: [Current listener log, 2020](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
+* Prospects for additional Orcasound training & testing data:
+  * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
+  * [Current listener log, 2020](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
 
 
 ## Machine learning efforts and accomplishments:
