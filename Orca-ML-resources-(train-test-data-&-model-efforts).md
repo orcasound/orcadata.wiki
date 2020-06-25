@@ -52,7 +52,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 * SRKWs
   * Orca Behavior Institute (Monika Wieland), historic data from cabled Lime Kiln State Park and some 
   * NOAA (Marla Holt, Candice Emmons), mostly autonomous recorders on outer coast WA
-  * ONC (Kristen Kanes, Science open data set in 2020?), cabled arrays on outer BC shelf (and Georgia Strait)
+  * ONC (Kristen Kanes, Science open data set in 2020?), cabled arrays on outer BC shelf (Barkley Canyon; and Georgia Strait? Early verions were not specific to ecotype?)
   * DFO (James Pilkington), mostly autonomous recorders on outer coast BC (mostly clips? may be specific to ecotype)
   * SMRU/TWM (Jason Wood), some labeled by Alex Harris (30,000 general KWs; 30,000 non-KWs)
   * JASCO (), 5 second clips
