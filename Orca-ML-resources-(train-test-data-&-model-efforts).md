@@ -6,6 +6,8 @@ And then there are some catch-all sections with other resources at the bottom...
 
 ## Orca-specific training & testing data sets
 
+### Orcasound data
+
 This section contains Orcasound data sets aimed at training and testing machine learning models that detect or classify the signals of Southern Resident Killer Whales. The primary focus is on binary classification of any SRKW calls (yes/no), but labels may also indicate call type, or whistles, or clicks. 
 
 NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
@@ -44,6 +46,25 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 * Prospects for additional Orcasound training & testing data:
   * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
   * [Current listener log, 2020](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
+
+### Non-Orcasound labeled data sources (not necessarily open)
+
+* SRKWs
+  * Orca Behavior Institute (Monika Wieland), historic data from cabled Lime Kiln State Park and some 
+  * NOAA (Marla Holt, Candice Emmons), mostly autonomous recorders on outer coast WA
+  * ONC (Kristen Kanes, Science open data set in 2020?), cabled arrays on outer BC shelf (and Georgia Strait)
+  * DFO (James Pilkington), mostly autonomous recorders on outer coast BC (mostly clips? may be specific to ecotype)
+  * SMRU/TWM (Jason Wood), some labeled by Alex Harris (30,000 general KWs; 30,000 non-KWs)
+  * JASCO (), 5 second clips
+* NRKWs
+  * OrcaSPOT (Paul Spong, Helena Symonds), cabled near-shore hydrophones in Johnstone Strait, B.C.
+* Alaska residents
+  * OrcaCNN (Dan Olsen), autonomous recorders with signals from KWs (also Bigg's?)
+* Bigg's (transients)
+  * No labeled data
+* General KW ecotypes
+  * Watkins Marine Mammal Library (WHOI), global ecotypes
+
 
 
 ## Machine learning efforts and accomplishments:
