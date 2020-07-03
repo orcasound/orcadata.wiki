@@ -62,8 +62,18 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * OrcaCNN (Dan Olsen), autonomous recorders with signals from KWs (also Bigg's?)
 * Bigg's (transients)
   * No labeled data
+  * Raw data sources:
+    * [U.S. Navy recording of transients in Dabob Bay](http://www.beamreach.org/2009/08/27/navy-recording-of-transient-orcas) (2005, ~42 minutes of vocalization, echolocation, percussives; mp3 format from original AIFF...)
+    * John Ford contribution to Orcasound open-access data project of [transient call types (T1,3,7,8)](http://orcasound.net/data/raw/transients-Ford/96-08-25/) (Recorded by F. Thomsen on August 25 1996 near Numas I., Queen Charlotte Strait with many calls from T014, T015)
+    * Orcasound recordings (inland waters of Washington State)
+      * [2017 Aug 29: Bigg's recorded along with theodolite observations of surface behavior](https://www.orcasound.net/2017/08/29/land-based-team-observes-biggs-transient-killer-whales-during-first-week/); raw data -- [~50 minutes in 5-minute .wav format files from Orcasound Lab about 13:14-14:06](http://www.orcasound.net/data/2017-slow-down/raw/audio/20170821-Biggs-KW/)
+      * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training or testing of a binary classifier...
+      * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training or testing of a binary classifier...
+    * Alaskan transients (via Dan Olsen and Hannah Myers)
+      * Many recordings of AT1s (only 7 individuals left; unique sounding calls relative to other transients)
+      * Gulf of Alaska transients (need to be digitized)
 * General KW ecotypes
-  * Watkins Marine Mammal Library (WHOI), global ecotypes
+  * [Watkins Marine Mammal Library (WHOI), global killer whale ecotypes](https://whoicf2.whoi.edu/science/B/whalesounds/bestOf.cfm?code=BE7A) (1960-1993)
 
 
 
