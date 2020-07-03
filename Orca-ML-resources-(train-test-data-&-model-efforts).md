@@ -8,11 +8,11 @@ And then there are some catch-all sections with other resources at the bottom...
 
 ### Orcasound data
 
-This section contains Orcasound data sets aimed at training and testing machine learning models that detect or classify the signals of Southern Resident Killer Whales. The primary focus is on binary classification of any SRKW calls (yes/no), but labels may also indicate call type, or whistles, or clicks. 
+This section contains Orcasound data sets aimed at training and testing machine learning models that detect or classify the signals of killer whales. The primary focus is on binary classification of any Southern Resident Killer Whales SRKW calls (yes/no), but labels may also indicate call type, or whistles, or clicks, and there are also some resources related to Bigg's or transient killer whales. 
 
-NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html)
+NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html). Many of these data are aggregated within the [Orcasound "Acoustic Sandbox"](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (a public S3 bucket).
 
-* Orcasound [Acoustic Sandbox](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (Public S3 bucket)
+* SRKW training and test data (in open-access Orcasound archives)Orcasound [Acoustic Sandbox]
   * Training data 
     * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
     * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab))
@@ -43,6 +43,14 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
           * Audio data
           * Metadata
 
+* Bigg's (transient) killer whale training and test data:
+  * Un-labeled
+    * [2017 Aug 29: Bigg's recorded along with theodolite observations of surface behavior](https://www.orcasound.net/2017/08/29/land-based-team-observes-biggs-transient-killer-whales-during-first-week/); raw data -- [~50 minutes in 5-minute .wav format files from Orcasound Lab about 13:14-14:06](http://www.orcasound.net/data/2017-slow-down/raw/audio/20170821-Biggs-KW/)
+  * Labeled
+    * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training or testing of a binary classifier...
+    * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training or testing of a binary classifier...
+  * Direct link to open training and test sets (coming soon?)
+
 * Prospects for additional Orcasound training & testing data:
   * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
   * [Current listener log, 2020](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
@@ -55,7 +63,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * ONC (Kristen Kanes, Science open data set in 2020?), cabled arrays on outer BC shelf (Barkley Canyon; and Georgia Strait? Early verions were not specific to ecotype?)
   * DFO (James Pilkington), mostly autonomous recorders on outer coast BC (mostly clips? may be specific to ecotype)
   * SMRU/TWM (Jason Wood), some labeled by Alex Harris (30,000 general KWs; 30,000 non-KWs)
-  * JASCO (), 5 second clips
+  * JASCO (David Hannay? Ruth Joy?), 5 second clips
 * NRKWs
   * OrcaSPOT (Paul Spong, Helena Symonds), cabled near-shore hydrophones in Johnstone Strait, B.C.
 * Alaska residents
@@ -65,10 +73,6 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * Raw data sources:
     * [U.S. Navy recording of transients in Dabob Bay](http://www.beamreach.org/2009/08/27/navy-recording-of-transient-orcas) (2005, ~42 minutes of vocalization, echolocation, percussives; mp3 format from original AIFF...)
     * John Ford contribution to Orcasound open-access data project of [transient call types (T1,3,7,8)](http://orcasound.net/data/raw/transients-Ford/96-08-25/) (Recorded by F. Thomsen on August 25 1996 near Numas I., Queen Charlotte Strait with many calls from T014, T015)
-    * Orcasound recordings (inland waters of Washington State)
-      * [2017 Aug 29: Bigg's recorded along with theodolite observations of surface behavior](https://www.orcasound.net/2017/08/29/land-based-team-observes-biggs-transient-killer-whales-during-first-week/); raw data -- [~50 minutes in 5-minute .wav format files from Orcasound Lab about 13:14-14:06](http://www.orcasound.net/data/2017-slow-down/raw/audio/20170821-Biggs-KW/)
-      * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training or testing of a binary classifier...
-      * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training or testing of a binary classifier...
     * Alaskan transients (via Dan Olsen and Hannah Myers)
       * Many recordings of AT1s (only 7 individuals left; unique sounding calls relative to other transients)
       * Gulf of Alaska transients (need to be digitized)
