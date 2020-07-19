@@ -1,5 +1,9 @@
 ## AWS CLI cheat sheet for ML resources ##
 
+Installation:
+
+Run `python -m  pip install awscli` to get [aws cli](https://pypi.org/project/awscli/)
+
 Most resources are located within the Orcasound Acoustic Sandbox bucket on AWS S3. Since you can't use a web browser to explore the Orcasound S3 resources (without an AIM role), here are some AWS CLI short-cuts for initial interactions and contributions -- like hacking for a day:
 
 `aws --no-sign-request s3 ls s3://acoustic-sandbox`
