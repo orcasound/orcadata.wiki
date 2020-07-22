@@ -67,7 +67,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 * NRKWs
   * OrcaLab (Paul Spong, Helena Symonds), cabled near-shore hydrophones in Johnstone Strait, B.C.
     * Orchive (data archive by Steve Ness at UVic)
-    * OrcaSPOT (German ML effort published in 2019)
+    * OrcaSPOT (Bergler et al. ML effort published in 2019)
       * [OrcaSPOT repo](https://github.com/ChristianBergler/ORCA-SPOT) (Python code)
       * [OrcaSPOT publication](https://www.nature.com/articles/s41598-019-47335-w) (2019)
   * [Pacific Wild unlabeled archive](https://soundcloud.com/pacificwild0 (Soundcloud), cabled near-shore hydrophones in central B.C., near Bella Bella.
