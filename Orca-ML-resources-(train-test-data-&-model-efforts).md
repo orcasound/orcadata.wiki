@@ -53,7 +53,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 
 * Prospects for additional Orcasound training & testing data:
   * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
-  * [Current listener log, 2020](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
+  * [Current listener log](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
 
 ### Non-Orcasound labeled data sources (not necessarily open)
 
@@ -65,7 +65,12 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * SMRU/TWM (Jason Wood), some labeled by Alex Harris (30,000 general KWs; 30,000 non-KWs)
   * JASCO (David Hannay? Ruth Joy?), 5 second clips
 * NRKWs
-  * OrcaSPOT (Paul Spong, Helena Symonds), cabled near-shore hydrophones in Johnstone Strait, B.C.
+  * OrcaLab (Paul Spong, Helena Symonds), cabled near-shore hydrophones in Johnstone Strait, B.C.
+    * Orchive (data archive by Steve Ness at UVic)
+    * OrcaSPOT (German ML effort published in 2019)
+      * [OrcaSPOT repo](https://github.com/ChristianBergler/ORCA-SPOT) (Python code)
+      * [OrcaSPOT publication](https://www.nature.com/articles/s41598-019-47335-w) (2019)
+  * [Pacific Wild unlabeled archive](https://soundcloud.com/pacificwild0 (Soundcloud), cabled near-shore hydrophones in central B.C., near Bella Bella.
 * Alaska residents
   * OrcaCNN (Dan Olsen), autonomous recorders with signals from KWs (also Bigg's?)
 * Bigg's (transients)
