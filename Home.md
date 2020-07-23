@@ -4,6 +4,8 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (2020, 2019)
 **2020**
+* Jul: Microsoft annual hackathon (7/27-29) goal: real-time inference prototype! [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Create-a-thon (7/18, focus on design/dev of human learning UI)
+* Jun: [AI4orcas project page](https://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/) launched, including Google Summer of Code project on active learning
 * May: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hack for Your Mother ([5/9](https://www.eventbrite.com/e/hack-for-your-mother-tickets-91341429675#), Orcasound 2.0 web app launch)
 * Mar: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hacky-St.-Patrick's-Day ([3/14](https://www.eventbrite.com/e/st-hack-tricks-day-tickets-83849067819), Orcasound); Microsoft remote-only hackathon (3/28, Pod.Cast + OrcaHello)
 * Feb: Microsoft Hackathon (2/29, Pod.Cast + OrcaHello)
