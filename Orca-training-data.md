@@ -1,0 +1,69 @@
+There are *many* recordings of killer whales available, but relative to other marine mammal species, there is a paucity of labeled data. For example, many toothed whale species are included in the [Mobysound archive]9https://www.mobysound.org/mobysound.html), but not yet killer whales (as of July, 2020).
+
+This page documents the growing array of labeled data specific to killer whale ecotypes, with a primary focus on Southern Resident Killer Whales, and a secondary focus on other ecotypes of the Northeast Pacific Ocean. *Open* data sources, including those provided by Orcasound member organizations, are listed first to promote collaboration. Closed data sources are listed in the hope that they become valuable to the open-source and open data community in the future.
+
+# Open data sources 
+
+## Orcasound data
+
+This section contains Orcasound data sets aimed at training machine learning models that detect or classify the signals of killer whales. The primary focus is on binary classification of any Southern Resident Killer Whales SRKW calls (yes/no), but labels may also indicate call type, or whistles, or clicks, and there are also some resources related to Bigg's or transient killer whales. 
+
+NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html). Many of these data are aggregated within the [Orcasound "Acoustic Sandbox"](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (a public S3 bucket).
+
+* SRKW training data (in open-access Orcasound archives)Orcasound [Acoustic Sandbox]
+    * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
+    * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab))
+    * July 05, 2019 (S3 objects containing ~1 hr of HLS data each with SRKW signals)
+      * To do: list them here...
+    * Southern Resident Killer Whale (SRKW) call catalog (John Ford, 1989; supplemented by Rich Osborne)
+      * [Orcasound archive w/o human narration](http://www.orcasound.net/data/product/biophony/SRKW/call-catalog/no-narration_flac+mp3+ogg+spectrograms/)
+      * [Github repository archive](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) FLAC, ogg, mp3 formats
+ * Bigg's (transient) killer whale training and test data:
+  * Un-labeled
+    * [2017 Aug 29: Bigg's recorded along with theodolite observations of surface behavior](https://www.orcasound.net/2017/08/29/land-based-team-observes-biggs-transient-killer-whales-during-first-week/); raw data -- [~50 minutes in 5-minute .wav format files from Orcasound Lab about 13:14-14:06](http://www.orcasound.net/data/2017-slow-down/raw/audio/20170821-Biggs-KW/)
+  * Labeled
+    * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training or testing of a binary classifier...
+    * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training or testing of a binary classifier...
+  * Direct link to open training and test sets (coming soon?)
+
+* Prospects for additional Orcasound training & testing data:
+  * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
+  * [Current listener log](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
+
+* General KW ecotypes
+  * [Watkins Marine Mammal Library (WHOI), global killer whale ecotypes](https://whoicf2.whoi.edu/science/B/whalesounds/bestOf.cfm?code=BE7A) (1960-1993)
+
+
+# Closed or restricted data sources
+
+
+## Non-Orcasound labeled data sources (not necessarily or not yet open)
+
+* SRKWs
+  * Orca Behavior Institute (Monika Wieland), historic data from cabled Lime Kiln State Park and some 
+  * NOAA (Marla Holt, Candice Emmons), mostly autonomous recorders on outer coast WA
+  * ONC (Kristen Kanes, Science open data set in 2020?), cabled arrays on outer BC shelf (Barkley Canyon; and Georgia Strait? Early versions were not specific to ecotype?)
+  * DFO (James Pilkington), mostly autonomous recorders on outer coast BC (mostly clips? may be specific to ecotype)
+  * SMRU/TWM (Jason Wood), some labeled by Alex Harris (30,000 general KWs; 30,000 non-KWs)
+  * JASCO (David Hannay? Ruth Joy?), 5 second clips
+* NRKWs
+  * OrcaLab (Paul Spong, Helena Symonds), cabled near-shore hydrophones in Johnstone Strait, B.C.
+    * Orchive (data archive by Steve Ness at UVic)
+    * OrcaSPOT (Bergler et al. ML effort published in 2019)
+      * [OrcaSPOT repo](https://github.com/ChristianBergler/ORCA-SPOT) (Python code)
+      * [OrcaSPOT publication](https://www.nature.com/articles/s41598-019-47335-w) (2019)
+  * [Pacific Wild unlabeled archive](https://soundcloud.com/pacificwild0 (Soundcloud), cabled near-shore hydrophones in central B.C., near Bella Bella.
+* Alaska residents
+  * OrcaCNN (Dan Olsen), autonomous recorders with signals from KWs (also Bigg's?)
+* Bigg's (transients)
+  * No labeled data (to our knowledge)
+  * Raw data sources:
+    * [U.S. Navy recording of transients in Dabob Bay](http://www.beamreach.org/2009/08/27/navy-recording-of-transient-orcas) (2005, ~42 minutes of vocalization, echolocation, percussives; mp3 format from original AIFF...)
+    * John Ford contribution to Orcasound open-access data project of [transient call types (T1,3,7,8)](http://orcasound.net/data/raw/transients-Ford/96-08-25/) (Recorded by F. Thomsen on August 25 1996 near Numas I., Queen Charlotte Strait with many calls from T014, T015)
+    * Alaskan transients (via Dan Olsen and Hannah Myers)
+      * Many recordings of AT1s (only 7 individuals left; unique sounding calls relative to other transients)
+      * Gulf of Alaska transients (need to be digitized)
+
+
+
+
