@@ -4,6 +4,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (2020, 2019)
 **2020**
+* Aug: Google Summer of Code students Kunal and Diego develop an active learning tool ([OrcaAL app](https://github.com/orcasound/orcaal) | [OrcaAL research](https://github.com/orcasound/orcaal-research))
 * Jul: Microsoft annual hackathon (7/27-29) goal: real-time inference prototype! [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Create-a-thon (7/18, focus on design/dev of human learning UI)
 * Jun: [AI4orcas project page](https://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/) launched, including Google Summer of Code project on active learning
 * May: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hack for Your Mother ([5/9](https://www.eventbrite.com/e/hack-for-your-mother-tickets-91341429675#), Orcasound 2.0 web app launch)
