@@ -71,7 +71,10 @@ A test set (do not use for training!) subsampled as part of Pod.Cast Round 3. Th
 
 > Download with this command: `aws --no-sign-request s3 cp s3://acoustic-sandbox/labeled-data/detection/test/OrcasoundLab09272017_Test.tar.gz [DESTINATION]`
 
+## Ideal Test Dataset:
 
+An ideal test dataset would consist of not only just the calls and no-calls but also the other aquatic sounds, that are present inside the ocean. It would consist of the Boats and ship noises. It would not consist of an equal number of calls and no calls, but the dataset would be unbalanced since we are going to deploy the model in real-time, and in that scenario, the dataset would be quite unbalanced. The test dataset should be large enough to make sure that the model we are using is reliable and we can use it for real-time predictions. 
+ 
 # DataFormat
 
 (if you have admin access, look at [this S3 location](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/detection/))
