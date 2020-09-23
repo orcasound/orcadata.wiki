@@ -21,3 +21,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * Jul: Microsoft annual hackathon (7/27-29): built "Podcast" annotation tool (Akash, Prakruti, & Nithya)
 
 For more details, see the growing [list of documentation pages for each Orcasound machine learning effort](https://github.com/orcasound/orcadata/wiki/Orca-ML-teams-&-pages).
+
+## Deeper history of AI for Orcas project
+
+Starting in the early 2000s, members of the Orcasound community have been contemplating the application of artificial intelligence to the problem of detecting orcas acoustically. [Orcasound's AI for Orcas project page](https://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/) describes the evolution of our collective efforts. #ai4orcas
