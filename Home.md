@@ -8,8 +8,9 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * Jul: Microsoft annual hackathon (7/27-29) goal: real-time inference prototype! [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Create-a-thon (7/18, focus on design/dev of human learning UI)
 * Jun: [AI4orcas project page](https://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/) launched, including Google Summer of Code project on active learning
 * May: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hack for Your Mother ([5/9](https://www.eventbrite.com/e/hack-for-your-mother-tickets-91341429675#), Orcasound 2.0 web app launch)
+* Apr: Orcasound earns $15k Azure credits with University of Washington for the "Detect2Protect" proposal to the Leonardo DiCaprio Innovation Grant via Microsoft's AI for Earth program
 * Mar: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hacky-St.-Patrick's-Day ([3/14](https://www.eventbrite.com/e/st-hack-tricks-day-tickets-83849067819), Orcasound); Microsoft remote-only hackathon (3/28, Pod.Cast + OrcaHello)
-* Feb: Microsoft Hackathon (2/29, Pod.Cast + OrcaHello)
+* Feb: Microsoft Hackathon (2/29, Pod.Cast + OrcaHello); Orcasound becomes host organization for Google Summer of Code
 * Jan: Hackathons at Democracy Lab (1/11, Orcasound) and Microsoft (1/25, Pod.Cast + OrcaHello)
 
 **2019**
@@ -17,5 +18,6 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * Oct: Organize train/test data with Orcasound members, data, and Microsoft labeling tool (Pod.Cast)
 * Sep: Submit UW-led ML proposal to Leonardo Dicaprio Foundation + Microsoft "Innovation Grant"
 * Aug: Launch beta-testing of Orcasound UI with "I hear something" button for human listeners
+* Jul: Microsoft annual hackathon (7/27-29): built "Podcast" annotation tool (Akash, Prakruti, & Nithya)
 
 For more details, see the growing [list of documentation pages for each Orcasound machine learning effort](https://github.com/orcasound/orcadata/wiki/Orca-ML-teams-&-pages).
