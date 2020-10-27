@@ -2,7 +2,7 @@ There are *many* recordings of killer whales available, but relative to other ma
 
 This page documents the growing array of labeled data specific to killer whale ecotypes, with a primary focus on Southern Resident Killer Whales, and a secondary focus on other ecotypes of the Northeast Pacific Ocean. *Open* data sources, including those provided by [Orcasound member organizations](http://orcasound.net/join), are listed first to promote collaboration. Closed data sources are listed in the hope that they become available to the open-source and open-data communities in the future, or are otherwise valuable as reference points.
 
-Note: these data are for training models. For test data, please refer to the [orca test data wiki page](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
+**Note: these data are for training models. For test data, please refer to the [orca test data wiki page](https://github.com/orcasound/orcadata/wiki/Orca-test-data).**
 
 # Open data sources 
 
