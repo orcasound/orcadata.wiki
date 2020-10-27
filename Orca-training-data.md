@@ -10,7 +10,7 @@ This section contains Orcasound data sets aimed at training machine learning mod
 
 NOTE: To access these data you cannot use a browser. Instead note the URL and use the AWS Command Line Interface in a terminal window to access the public files. See the [Data access via AWS CLI page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) to learn more about the [AWS Command Line Interface](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-welcome.html). Many of these data are aggregated within the [Orcasound "Acoustic Sandbox"](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/) (a public S3 bucket).
 
-* SRKW training data (in open-access Orcasound archives)Orcasound [Acoustic Sandbox]
+* SRKW training data (in open-access Orcasound archives)
     * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
     * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab))
     * July 05, 2019 (S3 objects containing ~1 hr of HLS data each with SRKW signals)
@@ -18,13 +18,13 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * Southern Resident Killer Whale (SRKW) call catalog (John Ford, 1989; supplemented by Rich Osborne)
       * [Orcasound archive w/o human narration](http://www.orcasound.net/data/product/biophony/SRKW/call-catalog/no-narration_flac+mp3+ogg+spectrograms/)
       * [Github repository archive](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) FLAC, ogg, mp3 formats
- * Bigg's (transient) killer whale training and test data:
+
+* Bigg's (transient) killer whale training data:
   * Un-labeled
     * [2017 Aug 29: Bigg's recorded along with theodolite observations of surface behavior](https://www.orcasound.net/2017/08/29/land-based-team-observes-biggs-transient-killer-whales-during-first-week/); raw data -- [~50 minutes in 5-minute .wav format files from Orcasound Lab about 13:14-14:06](http://www.orcasound.net/data/2017-slow-down/raw/audio/20170821-Biggs-KW/)
   * Labeled
     * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training or testing of a binary classifier...
     * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training or testing of a binary classifier...
-  * Direct link to open training and test sets (coming soon?)
 
 * Prospects for additional Orcasound training & testing data:
   * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
@@ -32,12 +32,13 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 
 * General KW ecotypes
   * [Watkins Marine Mammal Library (WHOI), global killer whale ecotypes](https://whoicf2.whoi.edu/science/B/whalesounds/bestOf.cfm?code=BE7A) (1960-1993)
+  * Labeled data from the Watkins Marine Mammal Library's killer whale tapes (see [Podcast round 1](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive)
 
 
 # Closed or restricted data sources
 
 
-## Non-Orcasound labeled data sources (not necessarily or not yet open)
+## Non-Orcasound labeled data sources (not yet open, or licensing unclear)
 
 * SRKWs
   * Orca Behavior Institute (Monika Wieland), historic data from cabled Lime Kiln State Park and some 
