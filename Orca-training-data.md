@@ -27,6 +27,8 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * Labeled
     * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training of a binary classifier...
     * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training of a binary classifier...
+  * Bigg's call catalog
+    * John Ford contribution to Orcasound open-access data project of [transient call types (T1,3,7,8)](http://orcasound.net/data/raw/transients-Ford/96-08-25/) (Recorded by F. Thomsen on August 25 1996 near Numas I., Queen Charlotte Strait with many calls from T014, T015)
 
 * Prospects for additional Orcasound training (& testing) data:
   * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
@@ -62,7 +64,6 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * No labeled data (to our knowledge)
   * Raw data sources:
     * [U.S. Navy recording of transients in Dabob Bay](http://www.beamreach.org/2009/08/27/navy-recording-of-transient-orcas) (2005, ~42 minutes of vocalization, echolocation, percussives; mp3 format from original AIFF...)
-    * John Ford contribution to Orcasound open-access data project of [transient call types (T1,3,7,8)](http://orcasound.net/data/raw/transients-Ford/96-08-25/) (Recorded by F. Thomsen on August 25 1996 near Numas I., Queen Charlotte Strait with many calls from T014, T015)
     * Alaskan transients (via Dan Olsen and Hannah Myers)
       * Many recordings of AT1s (only 7 individuals left; unique sounding calls relative to other transients)
       * Gulf of Alaska transients (need to be digitized)
