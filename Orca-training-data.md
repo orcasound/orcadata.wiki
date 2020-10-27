@@ -1,6 +1,6 @@
-There are *many* recordings of killer whales available, but relative to other marine mammal species, there is a paucity of labeled data. For example, many toothed whale species are included in the [Mobysound archive]9https://www.mobysound.org/mobysound.html), but not yet killer whales (as of July, 2020).
+There are *many* recordings of killer whales available, but relative to other marine mammal species, there is a paucity of labeled data. For example, many toothed whale (Odontocete) species are included in the [Mobysound archive](https://www.mobysound.org/mobysound.html), but not yet killer whales (as of July, 2020).
 
-This page documents the growing array of labeled data specific to killer whale ecotypes, with a primary focus on Southern Resident Killer Whales, and a secondary focus on other ecotypes of the Northeast Pacific Ocean. *Open* data sources, including those provided by Orcasound member organizations, are listed first to promote collaboration. Closed data sources are listed in the hope that they become valuable to the open-source and open data community in the future.
+This page documents the growing array of labeled data specific to killer whale ecotypes, with a primary focus on Southern Resident Killer Whales, and a secondary focus on other ecotypes of the Northeast Pacific Ocean. *Open* data sources, including those provided by [Orcasound member organizations](http://orcasound.net/join), are listed first to promote collaboration. Closed data sources are listed in the hope that they become available to the open-source and open-data communities in the future, or are otherwise valuable as reference points.
 
 # Open data sources 
 
