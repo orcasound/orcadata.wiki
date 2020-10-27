@@ -2,8 +2,11 @@
 
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: [machine learning resources related to orcas](https://github.com/orcasound/orcadata/wiki/Orca-ML-resources-(train-test-data-&-model-efforts)) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams.
 
-## Most-recent progress (2020, 2019)
+## Most-recent progress (within the last year)
 **2020**
+* Nov: 2020 GSoC team hacks 
+* Oct: Val develops and tests edge detector on Jetson nano at Orcasound Lab; Microsoft team labels round 10 of Orcasound data, retrains models.
+* Sep: Microsoft's AI for Orcas team deploys real-time inference system on Orcasound Lab hydrophone for testing of performance and human moderation
 * Aug: Google Summer of Code students Kunal and Diego develop an active learning tool ([OrcaAL app](https://github.com/orcasound/orcaal) | [OrcaAL research](https://github.com/orcasound/orcaal-research))
 * Jul: Microsoft annual hackathon (7/27-29) goal: real-time inference prototype! [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Create-a-thon (7/18, focus on design/dev of human learning UI)
 * Jun: [AI4orcas project page](https://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/) launched, including Google Summer of Code project on active learning
@@ -12,6 +15,8 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * Mar: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hacky-St.-Patrick's-Day ([3/14](https://www.eventbrite.com/e/st-hack-tricks-day-tickets-83849067819), Orcasound); Microsoft remote-only hackathon (3/28, Pod.Cast + OrcaHello)
 * Feb: Microsoft Hackathon (2/29, Pod.Cast + OrcaHello); Orcasound becomes host organization for Google Summer of Code
 * Jan: Hackathons at Democracy Lab (1/11, Orcasound) and Microsoft (1/25, Pod.Cast + OrcaHello)
+
+## Recent progress (2019-2020)
 
 **2019**
 * Nov: Hackathons at Microsoft (11/7), UW (11/16), and DemocracyLab (11/23); Orcasound presents at Canadian deep learning and bioacoustic metadata workshops (11/19-22)
