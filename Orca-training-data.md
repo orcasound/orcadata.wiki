@@ -2,6 +2,8 @@ There are *many* recordings of killer whales available, but relative to other ma
 
 This page documents the growing array of labeled data specific to killer whale ecotypes, with a primary focus on Southern Resident Killer Whales, and a secondary focus on other ecotypes of the Northeast Pacific Ocean. *Open* data sources, including those provided by [Orcasound member organizations](http://orcasound.net/join), are listed first to promote collaboration. Closed data sources are listed in the hope that they become available to the open-source and open-data communities in the future, or are otherwise valuable as reference points.
 
+Note: these data are for training models. For test data, please refer to the [orca test data wiki page](https://github.com/orcasound/orcadata/wiki/Orca-test-data)
+
 # Open data sources 
 
 ## Orcasound data
@@ -23,10 +25,10 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * Un-labeled
     * [2017 Aug 29: Bigg's recorded along with theodolite observations of surface behavior](https://www.orcasound.net/2017/08/29/land-based-team-observes-biggs-transient-killer-whales-during-first-week/); raw data -- [~50 minutes in 5-minute .wav format files from Orcasound Lab about 13:14-14:06](http://www.orcasound.net/data/2017-slow-down/raw/audio/20170821-Biggs-KW/)
   * Labeled
-    * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training or testing of a binary classifier...
-    * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training or testing of a binary classifier...
+    * [2081 Dec 02: Bigg's & humpback nighttime recording with labels](http://www.orcasound.net/2018/12/02/humpback-and-biggs-killer-whales-serenading-in-the-darkness/); ~1hr lossy recording with labels that may need to be simplified/standardized for training of a binary classifier...
+    * [2018 Dec 07: blog post with metadata and link to labeled raw data in .wav format](http://www.orcasound.net/2018/12/08/biggs-bangs-the-sound-of-marine-mammal-death-heard-live/); raw data with labels -- [~1 hour mp3 format, labeled in Audacity by Scott Veirs](http://orcasound.net/data/raw/os/20181207_1730_Biggs-kill/), labels may need to be simplified/standardized for training of a binary classifier...
 
-* Prospects for additional Orcasound training & testing data:
+* Prospects for additional Orcasound training (& testing) data:
   * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
   * [Current listener log](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
 
