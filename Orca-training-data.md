@@ -34,9 +34,10 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * [Pod.Cast candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0) for additional rounds of annotation
   * [Current listener log](https://docs.google.com/spreadsheets/d/1yZIeknUozOD8cyzRvhrj1RDm-itBNeFrZ26TRhGV7fg/edit#gid=5)
 
+## Other open labeled data sources
 * General KW ecotypes
   * [Watkins Marine Mammal Library (WHOI), global killer whale ecotypes](https://whoicf2.whoi.edu/science/B/whalesounds/bestOf.cfm?code=BE7A) (1960-1993)
-  * Labeled data from the Watkins Marine Mammal Library's killer whale tapes (see [Podcast round 1](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive)
+  * Labeled data from the Watkins Marine Mammal Library's killer whale tapes (see [Podcast round 1](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive))
 
 
 # Closed or restricted data sources
@@ -59,7 +60,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
       * [OrcaSPOT publication](https://www.nature.com/articles/s41598-019-47335-w) (2019)
   * [Pacific Wild unlabeled archive](https://soundcloud.com/pacificwild0 (Soundcloud), cabled near-shore hydrophones in central B.C., near Bella Bella.
 * Alaska residents
-  * OrcaCNN (Dan Olsen), autonomous recorders with signals from KWs (also Bigg's?)
+  * OrcaCNN (Dan Olsen), many recordings from autonomous and boat-based hydrophone recording systems
 * Bigg's (transients)
   * No labeled data (to our knowledge)
   * Raw data sources:
