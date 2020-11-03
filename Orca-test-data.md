@@ -37,11 +37,9 @@ In pursuit of meaningful comparison of the performance of orca-specific models, 
 
 ### Clicks
 
-## Bigg's killer whales (aka West Coast transients)
+## Bigg's killer whale (aka West Coast transient) test sets
 
- * Direct link to open training and test sets (coming soon?)
+## Northeast Pacific humpback whale test sets
 
-### Calls
-
-## Humpback whales
+## Alaskan resident killer whale test sets
 
