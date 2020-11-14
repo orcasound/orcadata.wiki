@@ -1,4 +1,4 @@
-There are *many* recordings of killer whales available, but relative to other marine mammal species, there is a paucity of labeled data. For example, many toothed whale (Odontocete) species are included in the [Mobysound archive](https://www.mobysound.org/mobysound.html), but not yet killer whales (as of July, 2020).
+There are *many* recordings of killer whales available, but relative to other marine mammal species, there is a paucity of labeled data. For example, many toothed whale (Odontocete) species are included in the [Mobysound archive](https://www.mobysound.org/mobysound.html), but not yet southern resident killer whales (as of July, 2020).
 
 This page documents the growing array of labeled data specific to killer whale ecotypes, with a primary focus on Southern Resident Killer Whales, and a secondary focus on other ecotypes of the Northeast Pacific Ocean. *Open* data sources, including those provided by [Orcasound member organizations](http://orcasound.net/join), are listed first to promote collaboration. Closed data sources are listed in the hope that they become available to the open-source and open-data communities in the future, or are otherwise valuable as reference points.
 
@@ -43,6 +43,9 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * ~42 minutes of vocalization, echolocation, percussives
     * [AIFF and MP3 raw data and preliminary labels](http://www.beamreach.org/2009/08/27/navy-recording-of-transient-orcas)
     * [Mobysound odontocete annotated data set](https://www.mobysound.org/odontocetes3.html) with clicks of different categories labeled, and some "whistles" (pulsed calls?)
+      * [Unger metadata Word document](https://drive.google.com/file/d/1VGWw9f78ai7p2rEhShzlmrdx_zdtRqQz/view?usp=sharing) (via Google doc that allows public comments)
+      * label categories: all click types; burst pulse; buzz; click trains
+      * annotation by Sara Heimlich and/or Shaari Unger... but Triton was used for "whistles" and it's unclear whether click annotation was manual or automated.
 
 
 # Closed or restricted data sources
