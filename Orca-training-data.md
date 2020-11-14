@@ -38,6 +38,11 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 * General KW ecotypes
   * [Watkins Marine Mammal Library (WHOI), global killer whale ecotypes](https://whoicf2.whoi.edu/science/B/whalesounds/bestOf.cfm?code=BE7A) (1960-1993)
   * Labeled data from the Watkins Marine Mammal Library's killer whale tapes (see [Podcast round 1](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive))
+* West Coast Transient or Bigg's ecotype
+  * U.S. Navy recording of transients in Dabob Bay, 2005
+    * ~42 minutes of vocalization, echolocation, percussives
+    * [AIFF and MP3 raw data and preliminary labels](http://www.beamreach.org/2009/08/27/navy-recording-of-transient-orcas)
+    * [Mobysound odontocete annotated data set](https://www.mobysound.org/odontocetes3.html) with clicks of different categories labeled, and some "whistles" (pulsed calls?)
 
 
 # Closed or restricted data sources
@@ -64,7 +69,6 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 * Bigg's (transients)
   * No labeled data (to our knowledge)
   * Raw data sources:
-    * [U.S. Navy recording of transients in Dabob Bay](http://www.beamreach.org/2009/08/27/navy-recording-of-transient-orcas) (2005, ~42 minutes of vocalization, echolocation, percussives; mp3 format from original AIFF...)
     * Alaskan transients (via Dan Olsen and Hannah Myers)
       * Many recordings of AT1s (only 7 individuals left; unique sounding calls relative to other transients)
       * Gulf of Alaska transients (need to be digitized)
