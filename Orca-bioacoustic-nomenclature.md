@@ -1,14 +1,16 @@
-With inspiration from Phil Karlton’s wise saying “There are only two hard things in Computer Science: cache invalidation and naming things," let's try to reach wiki-consensus on orca and orca signal nomenclature!
+With inspiration from Phil Karlton’s wise saying “There are only two hard things in Computer Science: cache invalidation and naming things," let's try to reach wiki-consensus on orca bioacoustic nomenclature!
 
 # Orca signals
 
 The three types of vocalizations produced by killer whales:
 
 * call (aka "pulsed call")
-  * characterized by harmonics (therefore more complex than a whistle)  
+  * characterized by a fundamental frequency and harmonics (therefore more complex than a whistle)  
   * typical duration and bandwidth: ~1-3 s; 200-20,000 Hz
   * stereotyped calls (repeated and recognizable)
   * variable calls (not stereotyped)
+  * biphonic call = a call with two simultaneous, independently-modulated fundamental frequencies
+  * repertoire = stereotyped calls of a group
 * whistle
   * a single sinusoid with varying frequency ("for the most part" say Brown and Miller, 2007)
   * typical duration and bandwidth: ~1-10 s; 1000-20,000 Hz
@@ -39,7 +41,14 @@ With consideration of at least:
 
 # Orcas
 
-## Ecotypes and pods of the Northeast Pacific
+## Groups
+
+* matriline (aka "matrilineal line") = group from the same mother
+* pod = group of several matrilines
+* clan = group of pods that share calls
+
+
+## Ecotypes of the Northeast Pacific
 
 * SRKWs = Southern Resident Killer Whales
   * J, K, and L pods
@@ -47,7 +56,6 @@ With consideration of at least:
   * Many pods...
 * Bigg's = West Coast Transient Killer Whales
 * Offshores
-
 
 
 
