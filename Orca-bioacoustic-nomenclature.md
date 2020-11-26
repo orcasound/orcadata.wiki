@@ -6,7 +6,7 @@ The three types of vocalizations produced by killer whales:
 
 * call (aka "pulsed call")
   * characterized by a fundamental frequency and harmonics (therefore more complex than a whistle)  
-  * typical duration and bandwidth: ~1-3 s; 200-20,000 Hz
+  * typical duration and bandwidth: ~0.3-3 s; 200-20,000 Hz
   * stereotyped calls (repeated and recognizable)
   * variable calls (not stereotyped)
   * biphonic call = a call with two simultaneous, independently-modulated fundamental frequencies
