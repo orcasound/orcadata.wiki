@@ -4,19 +4,21 @@ With inspiration from Phil Karlton’s wise saying “There are only two hard th
 
 The three types of vocalizations produced by killer whales:
 
-* call (aka "pulsed call")
+* call (aka "pulsed call" or "pulsed signal")
+  * signal consists of pulses generated at repetition rates of ~250-2000 pulses/s (Ford, 1987)
   * characterized by a fundamental frequency and harmonics (therefore more complex than a whistle)  
-  * typical duration and bandwidth: ~0.3-3 s; 200-20,000 Hz
+  * typical duration and bandwidth: most ~0.5-1.5s, but range of 5 milliseconds to 10s (Ford, 1987); 200-20,000 Hz (Ford, 1987 says: "primary energy 1-6kHz, with some high-frequency components up to 30kHz)
   * stereotyped calls (repeated and recognizable)
   * variable calls (not stereotyped)
   * biphonic call = a call with two simultaneous, independently-modulated fundamental frequencies
   * repertoire = stereotyped calls of a group
 * whistle
   * a single sinusoid with varying frequency ("for the most part" say Brown and Miller, 2007)
+  * "non-pulsed or continuous waveform... a single, narrowband tone with little or no harmonic or sideband structure" ... and "extreme structural variability" (Ford, 1987)
   * typical duration and bandwidth: ~1-10 s; 1000-20,000 Hz
-* click (aka "echolocation" or "echolocation click" or "biosonar")
+* click (aka "echolocation" or "echolocation signal" or "biosonar")
   * a short, broadband pulse
-  * typical duration and bandwidth: 10-30 microseconds; 100-100,000 Hz)
+  * typical duration and bandwidth: 0.1-25 milliseconds (Ford, 1987); 100-100,000 Hz
   * impulse train = a series of broadband pulses
     * slow clicks = impulse train with inter-click interval (ICI) > 1 second
     * fast clicks = impulse train with ICI < 1 second
