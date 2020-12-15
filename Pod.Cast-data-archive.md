@@ -17,14 +17,31 @@ You will see two folders in <LOCATION> one for train and one for test.
 If you only want either train or test, pass in the --only_train or --only_test flag. By default, it will download both.
 
 # DataFormat
-
 * The train dataset consists of train/train.tsv file and train/wav directory.
 * The test dataset consists of test/test.tsv and test/wav directory.
 * A train/test TSV file contains entries in the following format.
-* A directory containing all the wav files pointed to by `wav_filename`
+
+```
+dataset	wav_filename	start_time_s	duration_s	location	date	pst_or_master_tape_identifier
+podcast_test_round1	OS_7_05_2019_08_24_00_.wav	52.172	1.1180000000000019	orcasound_lab	1562340736	OS_7_05_2019_08_24_00_.wav
+podcast_test_round1	OS_7_05_2019_08_24_00_.wav	54.876999999999995	1.1039999999999992	orcasound_lab	1562340736	OS_7_05_2019_08_24_00_.wav
+podcast_test_round1	OS_7_05_2019_08_24_00_.wav	69.70100000000001	2.6910000000000025	orcasound_lab	1562340736	OS_7_05_2019_08_24_00_.wav
+
+```
+Each line corresponds to an individual whale call starting at `start_time_s` and ending at `start_time_s + duration_s` in the wav_filename.
+
+`location` corresponds to the Orcasound hydrophone or data source from which this data was sourced.
+`dataset` describes which round on Pod.Cast created the data.
+* The train/wav or test/wav folder contains the wav files pointed to by `wav_filename`
 * The TSV file only contains entries for positive time segments in a given `wav_filename` - remaining time can be considered negative. 
-* There is a single zero-duration (0.0s) entry to indicate that a `wav_filename` contains only negative examples. 
+* There is a single zero-duration (0.0s) entry to indicate that a `wav_filename` contains only negative examples.
+
+# Existing Dataloader Implementations
+
+## AudioSet
 * The `AudioFileDataset` class implements a Pytorch Dataset/Dataloader that automatically splits data into appropriate windows, dealing with tiny segments appropriately. 
+
+## FastAI
 * To use the data with the FastAI dataloader, it first needs to be processed into the correct format, 
 * For more information, please contact akash7190@gmail.com or prakruti.gogia@gmail.com.
 
