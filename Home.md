@@ -4,7 +4,8 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (within the last year)
 **2020**
-* Nov: 2020 GSoC team hacks 
+* Dec: 2020 GSoC team presents at ASA; GSoC & Microsoft hackers present at Meridian "Winter Webinar"
+* Nov: 2020 GSoC team hack re OrcaAL & AK KWs; live inference running beta-test on all 3 nodes.
 * Oct: Val develops and tests edge detector on Jetson nano at Orcasound Lab; Microsoft team labels round 10 of Orcasound data, retrains models.
 * Sep: Microsoft's AI for Orcas team deploys real-time inference system on Orcasound Lab hydrophone for testing of performance and human moderation
 * Aug: Google Summer of Code students Kunal and Diego develop an active learning tool ([OrcaAL app](https://github.com/orcasound/orcaal) | [OrcaAL research](https://github.com/orcasound/orcaal-research))
