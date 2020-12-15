@@ -33,15 +33,21 @@ Each line corresponds to an individual whale call starting at `start_time_s` and
 `location` corresponds to the Orcasound hydrophone or data source from which this data was sourced.
 `dataset` describes which round on Pod.Cast created the data.
 * The train/wav or test/wav folder contains the wav files pointed to by `wav_filename`
-* The TSV file only contains entries for positive time segments in a given `wav_filename` - remaining time can be considered negative. 
-* There is a single zero-duration (0.0s) entry to indicate that a `wav_filename` contains only negative examples.
+* IMPORTANT: The TSV file only contains entries for positive time segments in a given `wav_filename` - remaining time can be considered negative. 
+* IMPORTANT: There is a single zero-duration (0.0s) entry to indicate that a `wav_filename` contains only negative examples.
 
 # Existing Dataloader Implementations
 
 ## AudioSet
 * The `AudioFileDataset` class implements a Pytorch Dataset/Dataloader that automatically splits data into appropriate windows, dealing with tiny segments appropriately. 
 
+```
+https://github.com/orcasound/orcaml/blob/master/data_ml/src/dataloader.py
+```
+
 ## FastAI
-* To use the data with the FastAI dataloader, it first needs to be processed into the correct format, 
+* To use the data with the FastAI dataloader, it first needs to be processed into the correct format. These instructions are coming soon.
+
+# Contact
 * For more information, please contact akash7190@gmail.com or prakruti.gogia@gmail.com.
 
