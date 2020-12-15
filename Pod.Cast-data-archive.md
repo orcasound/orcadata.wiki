@@ -10,14 +10,12 @@ To download the train and test datasets to <LOCATION> run
 
 ```
 git clone https://github.com/orcasound/orcaml .
-python ./orcaml/blob/master/data_ml/tools/download_datasets.py <LOCATION> (--only_train/--only_test)
+python ./orcaml/data_ml/tools/download_datasets.py <LOCATION> (--only_train/--only_test)
 ```
 
-You will see two folders in 
-## Ideal Test Dataset:
+You will see two folders in <LOCATION> one for train and one for test.
+If you only want either train or test, pass in the --only_train or --only_test flag. By default, it will download both.
 
-An ideal test dataset would consist of not only just the calls and no-calls but also the other aquatic sounds, that are present inside the ocean. It would consist of the Boats and ship noises. It would not consist of an equal number of calls and no calls, but the dataset would be unbalanced since we are going to deploy the model in real-time, and in that scenario, the dataset would be quite unbalanced. The test dataset should be large enough to make sure that the model we are using is reliable and we can use it for real-time predictions. 
- 
 # DataFormat
 
 A dataset consists of:
@@ -27,6 +25,11 @@ A dataset consists of:
 * The TSV file only contains entries for positive time segments in a given `wav_filename` - remaining time can be considered negative. 
 * There is a single tiny-duration (0/0.01s) entry to indicate that a `wav_filename` contains only negative examples. 
 * The `AudioFileDataset` class implements a Pytorch Dataset/Dataloader that automatically splits data into appropriate windows, dealing with tiny segments appropriately. 
+
+## Ideal Test Dataset:
+
+An ideal test dataset would consist of not only just the calls and no-calls but also the other aquatic sounds, that are present inside the ocean. It would consist of the Boats and ship noises. It would not consist of an equal number of calls and no calls, but the dataset would be unbalanced since we are going to deploy the model in real-time, and in that scenario, the dataset would be quite unbalanced. The test dataset should be large enough to make sure that the model we are using is reliable and we can use it for real-time predictions. 
+ 
 
 Datasets have been kept separate in case you would like to be more selective/play with resampling. To merge all data sources, simply concatenate all TSV files (minus the header) and copy all *.wav files to the same directory. 
 
