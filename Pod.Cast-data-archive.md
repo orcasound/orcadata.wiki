@@ -2,6 +2,8 @@
 
 These are currently available labeled data archives, prepared via the [Pod.Cast](https://aifororcas-podcast.azurewebsites.net/round9) system. For each 'Round', candidates for annotation were extracted from unlabeled data by running an existing classifier with a threshold tuned for high-recall. 
 
+NOTE: A positive label contains a whale call, a negative label does not contain a whale call.
+
 For details on dataset and download instructions see links below. For details on the data format and usage instructions see [Data format](#DataFormat). The data is in raw WAV format (20kHz for now) and not split into windows/spectrograms etc.  
 
 
@@ -15,6 +17,7 @@ python ./orcaml/data_ml/tools/download_datasets.py <LOCATION> (--only_train/--on
 
 You will see two folders in <LOCATION> one for train and one for test.
 If you only want either train or test, pass in the --only_train or --only_test flag. By default, it will download both.
+The total size of the dataset is ~ 10 GB. 
 
 # DataFormat
 * The train dataset consists of train/train.tsv file and train/wav directory.
