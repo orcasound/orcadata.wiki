@@ -5,6 +5,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 ## Most-recent progress (within the last year)
 **2021**
 * Jan: Val presents Jetson Nano "edge computing" talk at Meridian Winter Webinar; 4 project pages published at ai4orcas.net
+
 **2020**
 * Dec: 2020 GSoC team presents at ASA; GSoC & Microsoft hackers present at Meridian "Winter Webinar"
 * Nov: 2020 GSoC team hack re OrcaAL & AK KWs; live inference running beta-test on all 3 nodes.
