@@ -2,7 +2,7 @@
 
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: [machine learning resources related to orcas](https://github.com/orcasound/orcadata/wiki/Orca-ML-resources-(train-test-data-&-model-efforts)) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams. You may also be interested in the synopses of projects that leverage these open data at [ai4orcas.net](ai4orcas.net).
 
-## Most-recent progress (within the last year)
+## Most-recent progress (within the last year or so)
 **2021**
 * Feb: [Earth Species project adds Orcasound data to their library](https://github.com/earthspecies/library/tree/main/orcas)
 * Jan: Val presents Jetson Nano "edge computing" talk at Meridian Winter Webinar; 4 project pages published at ai4orcas.net
