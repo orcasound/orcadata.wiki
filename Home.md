@@ -4,6 +4,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (within the last year)
 **2021**
+* Feb: [Earth Species project adds Orcasound data to their library](https://github.com/earthspecies/library/tree/main/orcas)
 * Jan: Val presents Jetson Nano "edge computing" talk at Meridian Winter Webinar; 4 project pages published at ai4orcas.net
 
 **2020**
