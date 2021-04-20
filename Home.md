@@ -4,15 +4,16 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (within the last year or so)
 **2021**
+* Mar: After 6 months of beta-testing, Microsoft real-time inference system reaches 1300 detections (200 true positives), implements moderator UI improvements; HALLO project generates new labeled Canadian data; Akoustos project spins up.
 * Feb: [Earth Species project adds Orcasound data to their library](https://github.com/earthspecies/library/tree/main/orcas)
-* Jan: Val presents Jetson Nano "edge computing" talk at Meridian Winter Webinar; 4 project pages published at ai4orcas.net
+* Jan: Val/Scott presents [Jetson Nano "edge computing" talk](https://youtu.be/cKf1bC4lrFg?t=6644) at Meridian Winter Webinar; 3 project pages published at [ai4orcas.net](https://ai4orcas.net/projects/)
 
 **2020**
-* Dec: 2020 GSoC team presents at ASA; GSoC & Microsoft hackers present at Meridian "Winter Webinar"
+* Dec: 2020 GSoC team presents at ASA; GSoC students present [Orca Active Learning talk](https://youtu.be/ruUES5ui5a8?t=242) at Merdian "Winter Webinar" & Acoustical Society of America virtual meeting; Microsoft lead devs present [Real-time "ML in the Wild"](https://youtu.be/ruUES5ui5a8?t=4192) at Meridian "Winter Webinar"
 * Nov: 2020 GSoC team hack re OrcaAL & AK KWs; live inference running beta-test on all 3 nodes.
 * Oct: Val develops and tests edge detector on Jetson nano at Orcasound Lab; Microsoft team labels round 10 of Orcasound data, retrains models.
 * Sep: Microsoft's AI for Orcas team deploys real-time inference system on Orcasound Lab hydrophone for testing of performance and human moderation
-* Aug: Google Summer of Code students Kunal and Diego develop an active learning tool ([OrcaAL app](https://github.com/orcasound/orcaal) | [OrcaAL research](https://github.com/orcasound/orcaal-research))
+* Aug: Google Summer of Code (GSoC) students Kunal and Diego develop an active learning tool ([OrcaAL app](https://github.com/orcasound/orcaal) | [OrcaAL research](https://github.com/orcasound/orcaal-research))
 * Jul: Microsoft annual hackathon (7/27-29) goal: real-time inference prototype! [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Create-a-thon (7/18, focus on design/dev of human learning UI)
 * Jun: [AI4orcas project page](https://www.orcasound.net/portfolio/ai-for-orcas-open-bioacoustic-data-science/) launched, including Google Summer of Code project on active learning
 * May: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hack for Your Mother ([5/9](https://www.eventbrite.com/e/hack-for-your-mother-tickets-91341429675#), Orcasound 2.0 web app launch)
