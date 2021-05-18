@@ -4,6 +4,8 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (within the last year or so)
 **2021**
+* May: WGU hackathon explores human and machine detection databases (API for CosmoDB; SQL with Postgres DB)
+* Apr: 1-day Microsoft hackathon generates PRs to [ai4orcas-livesystem](https://github.com/orcasound/aifororcas-livesystem) to improve [OrcaHello live inference system](https://ai4orcas.net/portfolio/orcahello-live-inference-system/); HALLO project developing approaches to ecotype and pod classification
 * Mar: After 6 months of beta-testing, Microsoft real-time inference system reaches 1300 detections (200 true positives), implements moderator UI improvements; HALLO project generates new labeled Canadian data; Akoustos project spins up.
 * Feb: [Earth Species project adds Orcasound data to their library](https://github.com/earthspecies/library/tree/main/orcas)
 * Jan: Val/Scott presents [Jetson Nano "edge computing" talk](https://youtu.be/cKf1bC4lrFg?t=6644) at Meridian Winter Webinar; 3 project pages published at [ai4orcas.net](https://ai4orcas.net/projects/)
