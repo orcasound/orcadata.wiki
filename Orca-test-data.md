@@ -33,6 +33,12 @@ In pursuit of meaningful comparison of the performance of orca-specific models, 
     * Audio data
     * Metadata
 
+#### Labels for SRKW call type
+
+* Ford-Osborne tape (~1980s)
+  * A small but authoritative sample: 1-3 examples per call annotated back in the 1980s on a cassette tape by John Ford and later Rich Osborne. The Audacity labels should provide start/end times for at least a few examples of each call type.
+https://www.orcasound.net/data/processed/SRKW/call-catalog/Ford-osborne-tape-analysis+flac-no-narration/FordOsborneTape-Audacity-analysis.zip
+
 ### Whistles
 
 ### Clicks
