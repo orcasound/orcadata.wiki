@@ -1,4 +1,4 @@
-## AWS CLI cheat sheet for ML resources ##
+## AWS CLI cheat sheet: access static ML resources ##
 
 Installation:
 
@@ -19,7 +19,9 @@ Raw audio data (in WAV format) --
 
 `aws --no-sign-request s3 cp s3://acoustic-sandbox/orcasounds/call-examples.mp3 .`
 
-For accessing all data and resources stored in Orccasound S3 buckets, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md).
+## Access to live audio streams & other Orcasound data
+
+For accessing all data and resources stored in open Orcasound S3 buckets, including live audio streams for real-time inference experiments, see the [Orcasound access.md file](https://github.com/orcasound/orcadata/blob/master/access.md).
 
 
 
