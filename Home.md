@@ -5,7 +5,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 ## Most-recent progress (within the last year or so)
 **2021**
 * Sep: J pod returns after 5 month hiatus; OrcaHello team plans for annual Microsoft hackathon (now in Oct)...
-* Aug: L54s heard twice on Orcasound Lab hydrophones; GSoC student projects completed, including embedding visualizations for OrcaAL, and Github action workflow for increased data flow and algorithm deployment.
+* Aug: [L54s heard](https://www.orcasound.net/2021/08/25/exciting-s10-l-pod-calls-as-the-sun-sets-over-orcasound-lab/) twice on Orcasound Lab hydrophones; GSoC student projects completed, including embedding visualizations for OrcaAL, and Github action workflow for increased data flow and algorithm deployment.
 * July: K pod visits (but isn't heard on Orcasound hydrophones); HALLO project develops v0.3 of KW call model, onboards Sadman Sakib
 * June: [Orcasound GSoC students](https://www.orcasound.net/portfolio/google-summer-of-code-open-source-software-for-students-orcas/) work on embeddings, Github actions + OOI data, notifications, and v3 of Orcasound web app
 * May: WGU hackathon explores human and machine detection databases ([API for CosmoDB](https://aifororcasdetections.azurewebsites.net/index.html) | [SQL queries with Postgres DB](https://docs.google.com/document/d/1Aom_cYUdhuSj42xdlR8uc3wIxeJklOLVvmowNMklTgc/edit))
