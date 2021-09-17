@@ -8,9 +8,9 @@ The primary focus is on SRKW bouts, but our archive includes bouts of signals fr
 
 # Human detections
 
-Version 2 of the live-listening web app 
-
 ## 15 May 2021 data clip
+
+Version 2 of the live-listening web app offered an interactive feature to community scientists: a button to select whenever they heard anything interesting. Free text annotations were stored along with a datetime stamp (the time at which the tag was submitted). This is a ~9-month clip of the Heroku-hosted PostgreSQL database that holds these human detections.
 
 * Raw exported data from Heroku dashboard by Scott
   * [Dump of full Postgres database](http://orcasound.net/data/hackathons/WGU2021/20210515-dump-human-detection-binary) (binary)
@@ -21,9 +21,17 @@ Version 2 of the live-listening web app
 
 # Machine detections
 
-* [API for OrcaHello](https://aifororcasdetections.azurewebsites.net/index.html) -- un/moderated output from the real-time inference system (Cosmos database via Swagger)
-* 16 Sep 2021 data snapshot
+## 16 Sep 2021 OrcaHello detection table snapshot
+
   * [Raw JSON]()
   * Acquired quasi-manually using Microsoft Azure Storage Explorer [Cosmo DB Accounts (deprecated)]
   * (CosmoDB = aifororcasmetadatastore; predictions --> metadata --> Documents; query "SELECT * FROM c")
+  * 3457 total candidates: 2639 moderated; 818 unmoderated.
+  * 2280 false positives (86%); 347 true positives (13%); 12 unknown (1%).
 
+## API access
+
+Un/moderated output from the real-time inference system (Cosmos database via Swagger)
+
+* [API for OrcaHello](https://aifororcasdetections.azurewebsites.net/index.html)
+* [OrcaHello dashboard](https://aifororcas.azurewebsites.net/Dashboard) with summary of raw and moderated 60-second candidates
