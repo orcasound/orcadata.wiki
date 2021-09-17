@@ -31,7 +31,7 @@ Version 2 of the live-listening web app offered an interactive feature to commun
 
 ### 16 Sep 2021 OrcaHello detection table snapshot (~3500 candidates)
 
-  * [Raw JSON]()
+  * [Raw JSON](https://orcasound.net/data/product/ml/210916-2240-Cosmo-dump.json) (10 MB, 3476 rows)
   * Acquired quasi-manually using Microsoft Azure Storage Explorer [Cosmo DB Accounts (deprecated)]
   * (CosmoDB = aifororcasmetadatastore; predictions --> metadata --> Documents; query "SELECT * FROM c")
   * 3457 total candidates: 2639 moderated; 818 unmoderated.
