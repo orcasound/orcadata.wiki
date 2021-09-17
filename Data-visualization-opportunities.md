@@ -12,7 +12,7 @@ The primary focus is on SRKW bouts, but our archive includes bouts of signals fr
 
 ## 15 May 2021 data clip
 
-Version 2 of the live-listening web app offered an interactive feature to community scientists: a button to select whenever they heard anything interesting. Free text annotations were stored along with a datetime stamp (the time at which the tag was submitted). This is a ~9-month clip of the Heroku-hosted PostgreSQL database that holds these human detections.
+Version 2 of the live-listening web app offered an interactive feature to community scientists: a button to select whenever they heard anything interesting. Free text annotations were stored along with a datetime stamp (the time at which the tag was submitted). This is a ~9-month clip of the Heroku-hosted PostgreSQL database that holds these human detections. It was generated and analyzed in a preliminary fashion during a DemocracyLab hackathon associated with Western Governors' University. The students have provided some tips on ingesting and processing these data in the [hackathon project Google doc[(https://docs.google.com/document/d/1Aom_cYUdhuSj42xdlR8uc3wIxeJklOLVvmowNMklTgc/edit#heading=h.bgvz2zc951i8).
 
 * Raw exported data from Heroku dashboard by Scott
   * [Dump of full Postgres database](http://orcasound.net/data/hackathons/WGU2021/20210515-dump-human-detection-binary) (binary)
