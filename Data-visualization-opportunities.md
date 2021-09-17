@@ -10,7 +10,7 @@ The primary focus is on SRKW bouts, but our archive includes bouts of signals fr
 
 # Human detections
 
-## 15 May 2021 data clip
+## 15 May 2021 data clip (~2000 rows)
 
 Version 2 of the live-listening web app offered an interactive feature to community scientists: a button to select whenever they heard anything interesting. Free text annotations were stored along with a datetime stamp (the time at which the tag was submitted). This is a ~9-month clip of the Heroku-hosted PostgreSQL database that holds these human detections. It was generated and analyzed in a preliminary fashion during a DemocracyLab hackathon associated with Western Governors' University. The students have provided some tips on ingesting and processing these data in the [hackathon project Google doc](https://docs.google.com/document/d/1Aom_cYUdhuSj42xdlR8uc3wIxeJklOLVvmowNMklTgc/edit#heading=h.bgvz2zc951i8).
 
@@ -23,7 +23,13 @@ Version 2 of the live-listening web app offered an interactive feature to commun
 
 # Machine detections
 
-## 16 Sep 2021 OrcaHello detection table snapshot
+## [OrcaHello](https://ai4orcas.net/portfolio/orcahello-live-inference-system/) live inference system
+
+* OrcaHello dashboard](https://aifororcas.azurewebsites.net/Dashboard)
+  * summarizes raw and moderated 60-second candidates
+  * offers lists of tags and comments on positive vs negative candidates, with links to audio and spectrograms
+
+### 16 Sep 2021 OrcaHello detection table snapshot (~3500 candidates)
 
   * [Raw JSON]()
   * Acquired quasi-manually using Microsoft Azure Storage Explorer [Cosmo DB Accounts (deprecated)]
@@ -31,9 +37,9 @@ Version 2 of the live-listening web app offered an interactive feature to commun
   * 3457 total candidates: 2639 moderated; 818 unmoderated.
   * 2280 false positives (86%); 347 true positives (13%); 12 unknown (1%).
 
-## API access
+### API access
 
 Un/moderated output from the real-time inference system (Cosmos database via Swagger)
 
 * [API for OrcaHello](https://aifororcasdetections.azurewebsites.net/index.html)
-* [OrcaHello dashboard](https://aifororcas.azurewebsites.net/Dashboard) with summary of raw and moderated 60-second candidates
+
