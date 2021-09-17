@@ -1,3 +1,5 @@
+Here we offer Orcasound data products that data scientists and bioacousticians may enjoy visualizing and analyzing. Acoustic bouts define a time series of valuable signals in the Orcasound audio data streams. Human and machine detections indicate when community scientists or automated algorithms hear signals of interest while listening to Orcasound live audio streams. 
+
 # Acoustic bouts
 
 These are periods of time when interesting signals were detected within the Orcasound live audio streams. Some were detected by human listeners via the [Orcasound web app](https://www.orcasound.net/portfolio/orcasound-app/) (version 2 launched May, 2020); others were detected by automated algorithms, like [OrcaHello](https://ai4orcas.net/portfolio/orcahello-live-inference-system/) (deployed in Sep/Oct, 2020). Each acoustic bout is ultimately defined first through a combination of human and machine detections, often contextualized by observations by local sighting networks, with start and end times usually extended to include weak signals and background noise conditions (before and after the event) through manual inspection by bioacoustic experts. 
