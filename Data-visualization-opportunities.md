@@ -25,7 +25,7 @@ Version 2 of the live-listening web app offered an interactive feature to commun
 
 ## [OrcaHello](https://ai4orcas.net/portfolio/orcahello-live-inference-system/) live inference system
 
-* OrcaHello dashboard](https://aifororcas.azurewebsites.net/Dashboard)
+* [OrcaHello dashboard](https://aifororcas.azurewebsites.net/Dashboard)
   * summarizes raw and moderated 60-second candidates
   * offers lists of tags and comments on positive vs negative candidates, with links to audio and spectrograms
 
