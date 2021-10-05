@@ -75,6 +75,16 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * Alaskan transients (via Dan Olsen and Hannah Myers)
       * Many recordings of AT1s (only 7 individuals left; unique sounding calls relative to other transients)
       * Gulf of Alaska transients (need to be digitized)
+* California recordings (ecotype uncertain unless in a sub-section)
+  * MARS mooring recordings (Monterey Bay, CA)
+    * 2/7/2019: [15-sec clip w/overlapping excitement calls](https://freesound.org/people/MBARI_MARS/sounds/458854/) and possibly a separate call from a single animal
+* Antarctic ecotypes
+  * McMurdo Station
+    * 1/25/2018: ["orcas 1km away"](https://pages.uoregon.edu/pcziko/media/MOO/audio_page/spectrogram_player/index.html)
+    * [direct link to raw mp3 recording](https://pages.uoregon.edu/pcziko/media/MOO/audio_page/spectrogram_player/audio/1.mp3)
+    * 2/15/2019: [100-minute Youtube recording of "killer whales"](https://www.youtube.com/watch?v=29neQ5mLT5E) -- comments indicate pod was ~1-2 km away, likely foraging for Antarctic toothfish.
+
+
 
 
 
