@@ -1,6 +1,11 @@
 # Orcasound HLS Archives 
 
-Around 2-3 years of recordings from Orcasound hydrophones are currently archived on AWS S3 in HLS format, organized as described here. 
+Around 2-3 years of recordings from Orcasound hydrophones are currently archived on AWS S3 in HLS format, organized as described here. The date-timestamp on the earliest data for each nodes are:
+
+* Oct 10, 2018, 14:36:14 (UTC-07:00) for Bush Point (Whidbey Island), aka `bush_point`
+* Oct 31, 2018, 16:17:19 (UTC-07:00) for Orcasound Lab (Haro Strait), aka `orcasound_lab`
+* Sep 11, 2019, 13:11:21 (UTC-07:00) for Port Townsend (Marine Science Center), aka `port_townsend`
+
 
 > NOTE: S3 is a blob storage & not a true filesystem, hence the namespace below the level of a `bucket` is flat unlike a filesystem where heirachical subfolders can be listed & accessed efficiently. 
 
