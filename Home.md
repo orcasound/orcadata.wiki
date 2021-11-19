@@ -4,6 +4,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (within the last year or so)
 **2021**
+* Nov: SRKWs in Puget Sound, humpbacks in Haro! OrcaHello migrates to new Azure subscription; coordination with HALLO on ASA/DCLDE/SSEC talks; Orcasound extern Emily Vierling catalyzes humpback non-song vocalization label standarization.
 * Oct: Beluga in Puget Sound! OrcaHello team improves real-time inference system during annual hackathon (Oct 12-14), including re-training model, continuous integration, moderator UI enhancements, and documentation. MBARI publishes acoustic archive via AWS open data repository.
 * Sep: J pod returns after 5 month hiatus; OrcaHello team plans for annual Microsoft hackathon; Alex Barnhill of [ORCA-SPOT](https://github.com/ChristianBergler/ORCA-SPOT) team joins Orcasound Slack.
 * Aug: [L54s heard](https://www.orcasound.net/2021/08/25/exciting-s10-l-pod-calls-as-the-sun-sets-over-orcasound-lab/) twice on Orcasound Lab hydrophones; GSoC student projects completed, including embedding visualizations for OrcaAL, and Github action workflow for increased data flow and algorithm deployment.
@@ -14,6 +15,9 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * Mar: After 6 months of beta-testing, Microsoft real-time inference system reaches 1300 detections (200 true positives), implements moderator UI improvements; HALLO project generates new labeled Canadian data; Akoustos project spins up.
 * Feb: [Earth Species project adds Orcasound data to their library](https://github.com/earthspecies/library/tree/main/orcas)
 * Jan: Val/Scott presents [Jetson Nano "edge computing" talk](https://youtu.be/cKf1bC4lrFg?t=6644) at Meridian Winter Webinar; 3 project pages published at [ai4orcas.net](https://ai4orcas.net/projects/)
+
+
+## Recent progress (2019-2020)
 
 **2020**
 * Dec: 2020 GSoC team presents at ASA; GSoC students present [Orca Active Learning talk](https://youtu.be/ruUES5ui5a8?t=242) at Merdian "Winter Webinar" & Acoustical Society of America virtual meeting; Microsoft lead devs present [Real-time "ML in the Wild"](https://youtu.be/ruUES5ui5a8?t=4192) at Meridian "Winter Webinar"
@@ -28,8 +32,6 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * Mar: [DemocracyLab](https://www.democracylab.org/index/?section=AboutProject&id=81) Hacky-St.-Patrick's-Day ([3/14](https://www.eventbrite.com/e/st-hack-tricks-day-tickets-83849067819), Orcasound); Microsoft remote-only hackathon (3/28, Pod.Cast + OrcaHello)
 * Feb: Microsoft Hackathon (2/29, Pod.Cast + OrcaHello); Orcasound becomes host organization for Google Summer of Code
 * Jan: Hackathons at Democracy Lab (1/11, Orcasound) and Microsoft (1/25, Pod.Cast + OrcaHello)
-
-## Recent progress (2019-2020)
 
 **2019**
 * Nov: Hackathons at Microsoft (11/7), UW (11/16), and DemocracyLab (11/23); Orcasound presents at Canadian deep learning and bioacoustic metadata workshops (11/19-22)
