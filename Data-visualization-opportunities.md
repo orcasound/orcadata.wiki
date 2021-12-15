@@ -24,17 +24,17 @@ This is a ~9-month clip of the Heroku-hosted PostgreSQL database that holds thes
 
 Explanation of the fields:
 
-`id` = unique identifier for the record within the Postgres database
-`playlist_timestamp` = A Unix datetime stamp indicating when the annotate audio data stream began
-`player_offset` = the number of seconds into the current stream when the annotation was made (likely time of label submission, rather than selection of the button)
-`source_ip` = IP of annotator
-`feed_id` = hydrophone location
-`inserted_at` = ?
-`updated_at` = ?
-`listener_count` = # of simultaneous listeners at the time of the annotation
-`timestamp` = datetime of the annotation (UTC time zone)
-`candidate_id` = unique id for any temporal grouping of the detection(s)
-`description` = free text label associated with the annotation event
+* `id` = unique identifier for the record within the Postgres database
+* `playlist_timestamp` = A Unix datetime stamp indicating when the annotate audio data stream began
+* `player_offset` = the number of seconds into the current stream when the annotation was made (likely time of label submission, rather than selection of the button)
+* `source_ip` = IP of annotator
+* `feed_id` = hydrophone location
+* `inserted_at` = ?
+* `updated_at` = ?
+* `listener_count` = # of simultaneous listeners at the time of the annotation
+* `timestamp` = datetime of the annotation (UTC time zone)
+* `candidate_id` = unique id for any temporal grouping of the detection(s)
+* `description` = free text label associated with the annotation event
 
 # Machine detections
 
