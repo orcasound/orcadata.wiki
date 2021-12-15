@@ -22,6 +22,20 @@ This is a ~9-month clip of the Heroku-hosted PostgreSQL database that holds thes
 * [Cleaned CSV](http://orcasound.net/data/hackathons/WGU2021/20210515-clean-clip-human-detection-data.csv) (removed rows with incomplete fields before 8/30/2019)
 * [Cleaned CSV in Google sheets](https://docs.google.com/spreadsheets/d/1G3TxQVMUN3GIzhW7FEqLipQEK95E0GfwZE-qbnMHTy4/edit#gid=423478869)
 
+Explanation of the fields:
+
+`id` = unique identifier for the record within the Postgres database
+`playlist_timestamp` = A Unix datetime stamp indicating when the annotate audio data stream began
+`player_offset` = the number of seconds into the current stream when the annotation was made (likely time of label submission, rather than selection of the button)
+`source_ip` = IP of annotator
+`feed_id` = hydrophone location
+`inserted_at` = ?
+`updated_at` = ?
+`listener_count` = # of simultaneous listeners at the time of the annotation
+`timestamp` = datetime of the annotation (UTC time zone)
+`candidate_id` = unique id for any temporal grouping of the detection(s)
+`description` = free text label associated with the annotation event
+
 # Machine detections
 
 ## [OrcaHello](https://ai4orcas.net/portfolio/orcahello-live-inference-system/) live inference system
