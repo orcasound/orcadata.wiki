@@ -29,6 +29,11 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
     * [Orcasound archive w/o human narration](http://www.orcasound.net/data/product/biophony/SRKW/call-catalog/no-narration_flac+mp3+ogg+spectrograms/)
     * [Github repository archive](https://github.com/orcasound/orcadata/tree/master/Sounds/catalog) FLAC, ogg, mp3 formats
 
+  * SRKW echolocation clicks in Orcasound bouts
+    * [Blog post highlighting part of a bout with many clicks](https://www.orcasound.net/2020/10/01/acoustic-inference-as-j-pod-departs-puget-sound-heads-to-canada/)
+    * You can search the column for "echolocation priority" in the [Google sheet of Orcasound labeling candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0)
+
+
 * Bigg's (transient) killer whale training data:
   * Un-labeled
     * [2017 Aug 29: Bigg's recorded along with theodolite observations of surface behavior](https://www.orcasound.net/2017/08/29/land-based-team-observes-biggs-transient-killer-whales-during-first-week/); raw data -- [~50 minutes in 5-minute .wav format files from Orcasound Lab about 13:14-14:06](http://www.orcasound.net/data/2017-slow-down/raw/audio/20170821-Biggs-KW/)
