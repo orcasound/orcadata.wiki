@@ -58,3 +58,12 @@ Un/moderated output from the real-time inference system (Cosmos database via Swa
 
 * [API for OrcaHello](https://aifororcasdetections.azurewebsites.net/index.html)
 
+# Marine animal location
+
+Data export from the real-time data collective, [Acartia](https://acartia.io), that spans the range of the endangered Southern Resident Killer  Whales (from northern California to northern British Columbia).
+
+## 22 April 2022 data dump
+
+* 23,500 rows of (x,y,t…) from acoustic or visual observations of various marine species (SRKWs, Bigg’s KW, humpbacks)
+* [.csv file](https://orcasound.net/data/raw/animal-locations/acartia-export-220421.csv) (5.5 MB)
+* [Google sheet](https://docs.google.com/spreadsheets/d/1EMegqhGAY-xHt8oaMODYHd3ErDDpsw531CtW2cU5X54/edit?usp=sharing)
