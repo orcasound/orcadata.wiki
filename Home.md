@@ -3,8 +3,15 @@
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: machine learning resources related to orcas ([training sets](https://github.com/orcasound/orcadata/wiki/Orca-training-data) | [test sets](https://github.com/orcasound/orcadata/wiki/Orca-test-data)) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams. You may also be interested in the synopses of projects that leverage these open data at [ai4orcas.net](https://ai4orcas.net).
 
 ## Most-recent progress (within the last year or so)
+**2022**
+* Apr: Earth Day hackathon organizes [Orcasound open data visualization opportunities](https://github.com/orcasound/orcadata/wiki/Data-visualization-opportunities); OrcaHello Azure subscription extended until Oct, 2022
+* Mar: [OrcaHello Dashboard](https://aifororcas.azurewebsites.net/dashboard) reaches 3,500 annotated 1-min candidates; Orcasound and HALLO project present at the DCLDE workshop in Hawaii
+* Feb: Orcasound accepted as 2022 GSoC host organization (3rd year)
+* Jan: OrcaHello tag cloud curated using standardized dictionary of labels.
+
 **2021**
-* Nov: SRKWs in Puget Sound, humpbacks in Haro! OrcaHello migrates to new Azure subscription; coordination with HALLO on ASA/DCLDE/SSEC talks; Orcasound extern Emily Vierling catalyzes humpback non-song vocalization label standarization.
+* Dec: Orcasound presents at the Acoustical Society of America meeting in Seattle
+* Nov: SRKWs in Puget Sound, humpbacks in Haro! OrcaHello migrates to new Azure subscription; coordination with HALLO on ASA/DCLDE/SSEC talks; Orcasound extern Emily Vierling catalyzes humpback non-song vocalization label standardization.
 * Oct: Beluga in Puget Sound! OrcaHello team improves real-time inference system during annual hackathon (Oct 12-14), including re-training model, continuous integration, moderator UI enhancements, and documentation. MBARI publishes acoustic archive via AWS open data repository.
 * Sep: J pod returns after 5 month hiatus; OrcaHello team plans for annual Microsoft hackathon; Alex Barnhill of [ORCA-SPOT](https://github.com/ChristianBergler/ORCA-SPOT) team joins Orcasound Slack.
 * Aug: [L54s heard](https://www.orcasound.net/2021/08/25/exciting-s10-l-pod-calls-as-the-sun-sets-over-orcasound-lab/) twice on Orcasound Lab hydrophones; GSoC student projects completed, including embedding visualizations for OrcaAL, and Github action workflow for increased data flow and algorithm deployment.
