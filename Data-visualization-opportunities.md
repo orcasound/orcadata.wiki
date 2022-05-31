@@ -67,3 +67,7 @@ Data export from the real-time data collective, [Acartia](https://acartia.io), t
 * 23,500 rows of (x,y,t…) from acoustic or visual observations of various marine species (SRKWs, Bigg’s KW, humpbacks)
 * [.csv file](https://orcasound.net/data/raw/animal-locations/acartia-export-220421.csv) (5.5 MB)
 * [Google sheet](https://docs.google.com/spreadsheets/d/1EMegqhGAY-xHt8oaMODYHd3ErDDpsw531CtW2cU5X54/edit?usp=sharing)
+
+# User data
+
+Users of Orcasound software and content generate data that could be visualized and/or integrated with other data streams. The [orcasound.net](https://orcasound.net/) web content (a stand-alone Wordpress site as of 2022) is tracked with Google analytics, as is Orcaound's live-listening web app (deployed at [live.orcasound.net](https://live.orcasound.net/)). There are also user subscription and feedback forms that generate user data. Some of these data sources have been visualized by Adrian (in 2021-22) at the [Orcasound User Data Dashboard](https://www.orcasound.net/orcasound-user-data-dashboard/).
