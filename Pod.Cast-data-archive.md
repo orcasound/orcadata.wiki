@@ -1,10 +1,16 @@
 # Data Archives
 
-These are currently available labeled data archives, prepared via the [Pod.Cast](https://aifororcas-podcast.azurewebsites.net/round9) system. For each 'Round', candidates for annotation were extracted from unlabeled data by running an existing classifier with a threshold tuned for high-recall. 
+A sub-set of Orcasound's open labeled data includes labeled data archives that were prepared via the [Pod.Cast](https://ai4orcas.net/portfolio/pod-cast-annotation-system/) system. For each 'Round' of data, [Orcasound candidates for annotation](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit?usp=sharing) were prioritized, extracted from an archive of unlabeled (raw audio) data, pre-labeled by running an existing classifier with a threshold tuned for high-recall, and validated by crowd-sourcing the predictions. For rounds 2-10, the validators were primarily Akash, Prakruti, Nithya, and Scott.
 
 NOTE: A positive label contains a whale call, a negative label does not contain a whale call.
 
-For details on dataset and download instructions see links below. For details on the data format and usage instructions see [Data format](#DataFormat). The data is in raw WAV format (20kHz for now) and not split into windows/spectrograms etc.  
+As of June 2022, the labeled training data in the S3 `acoustic-sandbox` bucket looks like this:
+
+<img width="1258" alt="Screen Shot 2022-06-29 at 11 20 46 AM" src="https://user-images.githubusercontent.com/14044595/176539881-256dbbd8-2571-4003-9fd6-d09dfea50577.png">
+
+The file `TrainDataLatest_PodCastAllRounds_123567910.tar.gz` contains all 10 rounds of data available to date (5.1 GB gzip, 6/29/2022).
+
+For details on dataset and download instructions, see links below. For details on the data format and usage instructions see [Data format](#DataFormat). The data is in raw WAV format (20kHz for now) and not split into windows/spectrograms etc.  
 
 
 # Download Instructions
