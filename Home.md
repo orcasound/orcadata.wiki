@@ -4,7 +4,11 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (within the last year or so)
 **2022**
-* Apr: Earth Day hackathon organizes [Orcasound open data visualization opportunities](https://github.com/orcasound/orcadata/wiki/Data-visualization-opportunities); OrcaHello Azure subscription extended until Oct, 2022
+* Aug: HALLO workshop on open data for SRKW movement forecast modeling (Aug 31 - Sep 01); Orcasound applies for AWS Open Data sponsorship (2 years); planning for Microsoft and DemocracyLab hackathons in Sept.
+* Jul: [First blog posts from Orcasound GSoC 2022 contributors](https://www.orcasound.net/portfolio/google-summer-of-code-open-source-software-for-students-orcas/) regarding: open source approaches to de-noising and source separation; ingestion of OOI hydrophone data from Oregon; refinement of the Orca Active Learning tool code & deployment.
+* Jun: Orcasound Google Summer of Code (GSoC) 2022 students begin coding
+* May: At DCLDE 2022 workshop, Beam Reach extern Emily Vierling shares her [Haro Humpback open data & dictionary project](https://github.com/orcasound/orcadata/wiki/Other-training-data:-humpback-whales), including a [humpback non-song vocalization dictionary](https://www.orcasound.net/portfolio/humpback-catalogue/) based on recordings from Haro Strait, WA, and an annotated training data set for 12 humpback signal types. 
+* Apr: Earth Day hackathon organizes [Orcasound open data visualization opportunities](https://github.com/orcasound/orcadata/wiki/Data-visualization-opportunities); OrcaHello Azure subscription extended until Oct, 2022.
 * Mar: [OrcaHello Dashboard](https://aifororcas.azurewebsites.net/dashboard) reaches 3,500 annotated 1-min candidates; Orcasound and HALLO project present at the DCLDE workshop in Hawaii
 * Feb: Orcasound accepted as 2022 GSoC host organization (3rd year)
 * Jan: OrcaHello tag cloud curated using standardized dictionary of labels.
