@@ -2,7 +2,7 @@
 
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: machine learning resources related to orcas ([training sets](https://github.com/orcasound/orcadata/wiki/Orca-training-data) | [test sets](https://github.com/orcasound/orcadata/wiki/Orca-test-data)) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams. You may also be interested in the synopses of projects that leverage these open data at [ai4orcas.net](https://ai4orcas.net).
 
-## Most-recent progress (within the last year or so)
+## Most-recent progress (within the last year or 2)
 **2022**
 * Aug: HALLO workshop on open data for SRKW movement forecast modeling (Aug 31 - Sep 01); Orcasound applies for AWS Open Data sponsorship (2 years); planning for Microsoft and DemocracyLab hackathons in Sept.
 * Jul: [First blog posts from Orcasound GSoC 2022 contributors](https://www.orcasound.net/portfolio/google-summer-of-code-open-source-software-for-students-orcas/) regarding: open source approaches to de-noising and source separation; ingestion of OOI hydrophone data from Oregon; refinement of the Orca Active Learning tool code & deployment.
