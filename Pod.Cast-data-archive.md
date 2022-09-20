@@ -14,7 +14,10 @@ For details on dataset and download instructions, see links below. For details o
 
 
 # Download Instructions
-To download the train and test datasets to <LOCATION> run 
+
+First, run `python -m pip install awscli` to get [aws cli](https://pypi.org/project/awscli/).
+
+Then, to download the train and test datasets to \<LOCATION\> run 
 
 ```
 git clone https://github.com/orcasound/orcaml .
