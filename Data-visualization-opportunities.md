@@ -52,11 +52,11 @@ Explanation of the fields:
   * 3457 total candidates: 2639 moderated; 818 unmoderated.
   * 2280 false positives (86%); 347 true positives (13%); 12 unknown (1%).
 
-### API access
+### REST API: programmatic access to OrcaHello candidates
 
-Un/moderated output from the real-time inference system (Cosmos database via Swagger)
+Un/moderated output from the real-time inference system (Azure-based CosmosDB database via Swagger)
 
-* [API for OrcaHello](https://aifororcasdetections.azurewebsites.net/index.html)
+* [API for OrcaHello](https://aifororcasdetections.azurewebsites.net/swagger/index.html)
 
 # Marine animal location
 
