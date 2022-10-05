@@ -68,6 +68,18 @@ Data export from the real-time data collective, [Acartia](https://acartia.io), t
 * [.csv file](https://orcasound.net/data/raw/animal-locations/acartia-export-220421.csv) (5.5 MB)
 * [Google sheet](https://docs.google.com/spreadsheets/d/1EMegqhGAY-xHt8oaMODYHd3ErDDpsw531CtW2cU5X54/edit?usp=sharing)
 
+# Pacific Salmon data
+
+The Southern Resident killer whales are focused on Pacific salmon as their primary prey source, especially large Chinook salmon returning to the big rivers of British Columbia (the Fraser) and Washington (the Columbia). Information about the marine distribution of salmon or the timing of their return to these rivers can help contextualize the acoustic and visual observations of SRKWs across their range -- from northern California to Alaska.
+
+Here are some sources of salmon data that could provide context for SRKW presence and movement observations:
+* [Albion Chinook test fishery](https://www.pac.dfo-mpo.gc.ca/fm-gp/fraser/docs/commercial/albionchinook-quinnat-eng.html) on the Fraser River
+* [Bonneville dam Chinook counts](https://idfg.idaho.gov/fish/chinook/dam-counts) on the Columbia River
+* [Shared salmon sheet](https://docs.google.com/spreadsheets/d/1mVJvsKnA1EiTn5zQZwo94pQA8U9CEtZfHBIKlDNxQ4E/edit#gid=1329696763)
+* Other ideas: Elwha or Kalamath rivers where dams have recently been removed?
+
+
+
 # User data
 
 Users of Orcasound software and content generate data that could be visualized and/or integrated with other data streams. The [orcasound.net](https://orcasound.net/) web content (a stand-alone Wordpress site as of 2022) is tracked with Google analytics, as is Orcaound's live-listening web app (deployed at [live.orcasound.net](https://live.orcasound.net/)). There are also user subscription and feedback forms that generate user data. Some of these data sources have been visualized by Adrian (in 2021-22) at the [Orcasound User Data Dashboard](https://www.orcasound.net/orcasound-user-data-dashboard/).
