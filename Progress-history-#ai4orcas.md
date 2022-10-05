@@ -1,5 +1,17 @@
 ## Recent progress (2019-2020)
 
+**2021**
+
+* Sep: J pod returns after 5 month hiatus; OrcaHello team plans for annual Microsoft hackathon; Alex Barnhill of [ORCA-SPOT](https://github.com/ChristianBergler/ORCA-SPOT) team joins Orcasound Slack.
+* Aug: [L54s heard](https://www.orcasound.net/2021/08/25/exciting-s10-l-pod-calls-as-the-sun-sets-over-orcasound-lab/) twice on Orcasound Lab hydrophones; GSoC student projects completed, including embedding visualizations for OrcaAL, and Github action workflow for increased data flow and algorithm deployment.
+* July: K pod visits (but isn't heard on Orcasound hydrophones); HALLO project develops v0.3 of KW call model, onboards Sadman Sakib
+* June: [Orcasound GSoC students](https://www.orcasound.net/portfolio/google-summer-of-code-open-source-software-for-students-orcas/) work on embeddings, Github actions + OOI data, notifications, and v3 of Orcasound web app
+* May: WGU hackathon explores human and machine detection databases ([API for CosmoDB](https://aifororcasdetections.azurewebsites.net/index.html) | [SQL queries with Postgres DB](https://docs.google.com/document/d/1Aom_cYUdhuSj42xdlR8uc3wIxeJklOLVvmowNMklTgc/edit))
+* Apr: 1-day Microsoft hackathon generates PRs to [ai4orcas-livesystem](https://github.com/orcasound/aifororcas-livesystem) to improve [OrcaHello live inference system](https://ai4orcas.net/portfolio/orcahello-live-inference-system/); HALLO project developing approaches to ecotype and pod classification
+* Mar: After 6 months of beta-testing, Microsoft real-time inference system reaches 1300 detections (200 true positives), implements moderator UI improvements; HALLO project generates new labeled Canadian data; Akoustos project spins up.
+* Feb: [Earth Species project adds Orcasound data to their library](https://github.com/earthspecies/library/tree/main/orcas)
+* Jan: Val/Scott presents [Jetson Nano "edge computing" talk](https://youtu.be/cKf1bC4lrFg?t=6644) at Meridian Winter Webinar; 3 project pages published at [ai4orcas.net](https://ai4orcas.net/projects/)
+
 **2020**
 * Dec: 2020 GSoC team presents at ASA; GSoC students present [Orca Active Learning talk](https://youtu.be/ruUES5ui5a8?t=242) at Merdian "Winter Webinar" & Acoustical Society of America virtual meeting; Microsoft lead devs present [Real-time "ML in the Wild"](https://youtu.be/ruUES5ui5a8?t=4192) at Meridian "Winter Webinar"
 * Nov: 2020 GSoC team hack re OrcaAL & AK KWs; live inference running beta-test on all 3 nodes.
