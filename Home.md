@@ -18,15 +18,6 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * Dec: Orcasound presents at the Acoustical Society of America meeting in Seattle
 * Nov: SRKWs in Puget Sound, humpbacks in Haro! OrcaHello migrates to new Azure subscription; coordination with HALLO on ASA/DCLDE/SSEC talks; Orcasound extern Emily Vierling catalyzes humpback non-song vocalization label standardization.
 * Oct: Beluga in Puget Sound! OrcaHello team improves real-time inference system during annual hackathon (Oct 12-14), including re-training model, continuous integration, moderator UI enhancements, and documentation. MBARI publishes acoustic archive via AWS open data repository.
-* Sep: J pod returns after 5 month hiatus; OrcaHello team plans for annual Microsoft hackathon; Alex Barnhill of [ORCA-SPOT](https://github.com/ChristianBergler/ORCA-SPOT) team joins Orcasound Slack.
-* Aug: [L54s heard](https://www.orcasound.net/2021/08/25/exciting-s10-l-pod-calls-as-the-sun-sets-over-orcasound-lab/) twice on Orcasound Lab hydrophones; GSoC student projects completed, including embedding visualizations for OrcaAL, and Github action workflow for increased data flow and algorithm deployment.
-* July: K pod visits (but isn't heard on Orcasound hydrophones); HALLO project develops v0.3 of KW call model, onboards Sadman Sakib
-* June: [Orcasound GSoC students](https://www.orcasound.net/portfolio/google-summer-of-code-open-source-software-for-students-orcas/) work on embeddings, Github actions + OOI data, notifications, and v3 of Orcasound web app
-* May: WGU hackathon explores human and machine detection databases ([API for CosmoDB](https://aifororcasdetections.azurewebsites.net/index.html) | [SQL queries with Postgres DB](https://docs.google.com/document/d/1Aom_cYUdhuSj42xdlR8uc3wIxeJklOLVvmowNMklTgc/edit))
-* Apr: 1-day Microsoft hackathon generates PRs to [ai4orcas-livesystem](https://github.com/orcasound/aifororcas-livesystem) to improve [OrcaHello live inference system](https://ai4orcas.net/portfolio/orcahello-live-inference-system/); HALLO project developing approaches to ecotype and pod classification
-* Mar: After 6 months of beta-testing, Microsoft real-time inference system reaches 1300 detections (200 true positives), implements moderator UI improvements; HALLO project generates new labeled Canadian data; Akoustos project spins up.
-* Feb: [Earth Species project adds Orcasound data to their library](https://github.com/earthspecies/library/tree/main/orcas)
-* Jan: Val/Scott presents [Jetson Nano "edge computing" talk](https://youtu.be/cKf1bC4lrFg?t=6644) at Meridian Winter Webinar; 3 project pages published at [ai4orcas.net](https://ai4orcas.net/projects/)
 
 For more details, see the growing [list of documentation pages for each Orcasound machine learning effort](https://github.com/orcasound/orcadata/wiki/Orca-ML-teams-&-pages).
 
