@@ -2,6 +2,11 @@
 
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: machine learning resources related to orcas ([training sets](https://github.com/orcasound/orcadata/wiki/Orca-training-data) | [test sets](https://github.com/orcasound/orcadata/wiki/Orca-test-data)) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams. You may also be interested in the synopses of projects that leverage these open data at [ai4orcas.net](https://ai4orcas.net).
 
+## Data Resources
+* Most resources are located within the Orcasound Acoustic Sandbox bucket on AWS S3. To see how to access those resources via AWS CLI, check [this page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI).
+* To know about the _**training data**_ of killer whales, check out the [Orca training data](https://github.com/orcasound/orcadata/wiki/Orca-training-data).
+* To know about the _**testing data**_ of killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
+
 ## Most-recent progress (within the last year)
 **2022**
 * Sep: Orcasound's GSoC 2022 contributors make [final reports](https://github.com/orcasound/orcagsoc/wiki/2022:-Ambra,-Benjamin,-Devdoot,-&-Karan); DemocracyLab hackathon (9/10) [connects Acartia.io to orcamap](https://drive.google.com/drive/folders/1CGUJc6kdLkN35GOOkWPy7NtzQyzqQIqi?usp=sharing); Microsoft hackathon (9/20-22, [Github Project](https://github.com/orgs/orcasound/projects/5)) refines OrcaHello UI, model training/deployment/monitoring, notifications, begins annotations to SRKW pod and call type, and establishes [first Kaggle for orca calls](https://www.kaggle.com/competitions/orca-call-recognition/overview)
