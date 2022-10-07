@@ -23,7 +23,7 @@ The 12 signal types in version 1.0 of this humpback signal dictionary are:
 
 ## Labeled data overview & attribution
 
-Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio data from 20ZZ-2021. These labeled data are part of Orcasound's AWS open data registry and are freely available under Orcasound's Creative Commons license ([CC BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/4.0/)). Please attribute any use of the dictionary and/or labeled data to: "Emily Vierling, 2022, Orcasound" with a link back to [orcasound.net](https://orcasound.net).
+Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio data from 3 days during October 03-28, 2021. These labeled data are part of Orcasound's AWS open data registry and are freely available under Orcasound's Creative Commons license ([CC BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/4.0/)). Please attribute any use of the dictionary and/or labeled data to: "Emily Vierling, 2022, Orcasound" with a link back to [orcasound.net](https://orcasound.net).
 
 ## Audio and annotation metadata
 
