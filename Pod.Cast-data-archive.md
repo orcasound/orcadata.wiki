@@ -17,17 +17,20 @@ For details on downloading and organizing training and test datasets, see links 
 Here is a synopsis of each round of annotated data generated using the Pod.Cast tool. All Orcasound date-times are in local (Pacific) time zone.
 
 1. Watkins library orca call samples from global killer whale populations. (NOT Orcasound data, so carries different license and does not include SRKWs!)
-2. July 05, 2019; 07:54-09:24  ([1.5 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://open.quiltdata.com/b/acoustic-sandbox/tree/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/))
+2. ? pods, 7/5/2019, 07:54-09:24 ([1.5 hrs of continuous 0.5-hr WAV files](https://open.quiltdata.com/b/acoustic-sandbox/tree/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab/))
+3. J+L pods, 9/27/2017, 8:29-9:50 (1.3 hrs Orcasound Lab HLS data)
+4. J pod, 11/14/2019, 12:50-14:10 (1.3 hrs Port Townsend HLS data) -- not included in .zip file due to low SNR?
+5. L+K pods, 7/25/2020, 19:15-20:15 (1.0 hrs Orcasound Lab HLS data)
+6. J pod, 9/1/2020, 14:45-16:45
+7. 
+8. Why not included in .zip file?
+9. 
+10. 
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-2 |  7/5/2019 |   |   |   |   | orcasound_lab | SRKW |   |   |   | Pocast .yml file note: "This was one of the early 'sightings' from 2019, and has a few particularly call rich sections."
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
-3 | 9/27/2017 | 8:29:00 | 9/27/2017 | 9:50 | 1.3 | orcasound_lab | SRKW | J+L |   | J19, J16, J36, J42, J50, L87, L72 & L105 | Pocast .yml file note: "This was one of the first few high-quality SRKWs sightings on Raspberry Pi-based Orcasound hydrophone nodes!"
-4 | 111/14/2019 | 12:50:00 | 11/14/2019 | 14:10:00 | 1.3 | port_townsend | SRKW | J |   |   | Listed in wiki as prospect for low S:N test set: "2.5 hours of data from the Port Townsend node labeled in Audacity by Scott"; live admin: SV faint calls 12:53 so set start to 12:50; clear calls around 13:45; last calls ~2:06p, so set end to 14:10podcast .yml file note: "This contains calls in challenging signal-to-noise-ratio conditions with 'splashing' water noise (different from Orcasound lab acoustic conditions)."
-5 | 7/25/2020 | 19:15:00 | 7/25/2020 | 20:15:00 | 1.0 | orcasound_lab | SRKW | L+K |   |   | FB Alisa: 20:01 - little L vocals.19:59 - Echolocation; Fred: 19:38-19:45 echolocation; OS admin: first signals (over ship noise) ~19:30 by SV, but faintly audible for some minutes before... so set start to 19:15. Last validated candidates at 20:05.. so set end to 20:15podcast yml file note (presumably for same time period, but defintiely on this dates: "This predominantly contains a variety of boat/ship noises whose tonal nature can cause a high false positive rate. "
-6 | 9/1/2020 | 14:45:00 | 9/1/2020 | 16:45:00 | 2.0 | orcasound_lab | SRKW | J |   |   | J pod went north to Open Bay, then turned back south with tug and other ships/boats providing variety of noise levels
-7 | 9/5/2020 |   | 9/5/2020 |   |   |   |   |   |   |   |  
+
+
+
 
 
 
