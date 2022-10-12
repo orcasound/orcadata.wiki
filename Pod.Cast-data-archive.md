@@ -8,7 +8,7 @@ As of June 2022, the labeled training data in the S3 `acoustic-sandbox` bucket l
 
 <img width="1258" alt="Screen Shot 2022-06-29 at 11 20 46 AM" src="https://user-images.githubusercontent.com/14044595/176539881-256dbbd8-2571-4003-9fd6-d09dfea50577.png">
 
-The file `TrainDataLatest_PodCastAllRounds_123567910.tar.gz` contains all 10 rounds of data available to date (5.1 GB gzip, 6/29/2022). As of 2022, this file and other open Orcasound data in the "Acoustic Sandbox" S3 bucket are available via the [Quilt open data browser](https://open.quiltdata.com/b/acoustic-sandbox/tree/labeled-data/detection/train/).
+The file `TrainDataLatest_PodCastAllRounds_123567910.tar.gz` contains 8 rounds of data, and is the most complete data set available to date (5.1 GB gzip, 6/29/2022). As of 2022, this file and other open Orcasound data in the "Acoustic Sandbox" S3 bucket are available via the [Quilt open data browser](https://open.quiltdata.com/b/acoustic-sandbox/tree/labeled-data/detection/train/).
 
 For details on downloading and organizing training and test datasets, see links below. For details on the Pod.Cast labeled data format and usage instructions see [Data format](#DataFormat). The audio data are in raw WAV format (20kHz for now) and not split into windows/spectrograms, etc.  
 
