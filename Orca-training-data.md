@@ -23,7 +23,6 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 
   * Unlabeled continuous recordings
     * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
-    * July 05, 2019 ([2 hrs of continuous 0.5-hr WAV files containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/labeled-data/classification/killer-whales/southern-residents/20190705/orcasound-lab))
     
   * Southern Resident Killer Whale (SRKW) call catalog (John Ford, 1989; supplemented by Rich Osborne)
     * [Orcasound archive w/o human narration](http://www.orcasound.net/data/product/biophony/SRKW/call-catalog/no-narration_flac+mp3+ogg+spectrograms/)
