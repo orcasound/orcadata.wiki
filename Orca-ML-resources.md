@@ -49,6 +49,7 @@ A roughly-chronological list of open efforts to develop orca-related machine lea
       * Initial remote only meetings in fall, 2020
       * 2 year post-doc starts Jan, 2021
 * Other
+  * 2021: [Earth Species Project adds orca data to their library](https://github.com/earthspecies/library/tree/main/orcas) with labeled data stored via archive.org
   * Praful and AI on the Beach (CA)
     * [MeetUp](https://www.meetup.com/AI-on-the-Beach)
     * [Github](https://github.com/aionthebeach)
