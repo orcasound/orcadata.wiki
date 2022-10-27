@@ -3,7 +3,8 @@
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: machine learning resources related to orcas ([training sets](https://github.com/orcasound/orcadata/wiki/Orca-training-data) | [test sets](https://github.com/orcasound/orcadata/wiki/Orca-test-data)) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams. You may also be interested in the synopses of projects that leverage these open data at [ai4orcas.net](https://ai4orcas.net).
 
 ## Data Resources
-* Most resources are located within the Orcasound Acoustic Sandbox bucket on AWS S3. To see how to access those resources via AWS CLI, check [this page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI).
+* Shared [Google sheet of Orcasound bioacoustic bouts with prioritized annotation candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0)
+* Most labeled data are located within the Orcasound Acoustic Sandbox bucket on AWS S3. To see how to access those resources via AWS CLI, check [this page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI).
 * To know about the _**training data**_ of killer whales, check out the [Orca training data](https://github.com/orcasound/orcadata/wiki/Orca-training-data).
 * To know about the _**testing data**_ of killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
 
