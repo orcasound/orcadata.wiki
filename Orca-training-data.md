@@ -31,6 +31,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
   * SRKW echolocation clicks in Orcasound bouts
     * [Blog post highlighting part of a bout with many clicks](https://www.orcasound.net/2020/10/01/acoustic-inference-as-j-pod-departs-puget-sound-heads-to-canada/)
     * You can search the column for "echolocation priority" in the [Google sheet of Orcasound labeling candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0)
+    * [192kHz recording of SRKW clicks](https://www.orcasound.net/data/product/biophony/SRKW/clicks/ResonLK-100807-221400-click-train.flac) (Lime Kiln State Park; 2007, when LK was an Orcasound node collecting data under CC license.)
 
 
 * Bigg's (transient) killer whale training data:
