@@ -79,6 +79,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
       * [OrcaSPOT repo](https://github.com/ChristianBergler/ORCA-SPOT) (Python code)
       * [OrcaSPOT publication](https://www.nature.com/articles/s41598-019-47335-w) (2019)
   * [Pacific Wild unlabeled archive](https://soundcloud.com/pacificwild0 (Soundcloud), cabled near-shore hydrophones in central B.C., near Bella Bella.
+  * [CRT recordings of Springer](https://www.cetaceanresearch.com/sounds/springer-sounds.html) aka A73, a juvenile NRKW discovered near Seattle in 2002 and eventually returned to her pod. (Joe Olson, 19 January 2002, between Seattle and Vashon Island near the ferry lanes)
 * Alaska residents
   * OrcaCNN (Dan Olsen), many recordings from autonomous and boat-based hydrophone recording systems
 * Bigg's (transients)
