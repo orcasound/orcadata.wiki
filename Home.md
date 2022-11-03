@@ -5,8 +5,8 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 ## Data Resources
 * Shared [Google sheet of Orcasound bioacoustic bouts with prioritized annotation candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0)
 * Most labeled data are located within the Orcasound Acoustic Sandbox bucket on AWS S3. To see how to access those resources via AWS CLI, check [this page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI).
-* To know about the _**training data**_ of killer whales, check out the [Orca training data](https://github.com/orcasound/orcadata/wiki/Orca-training-data).
-* To know about the _**testing data**_ of killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
+* To learn about _**training data**_ for killer whales, check out the [Orca training data](https://github.com/orcasound/orcadata/wiki/Orca-training-data).
+* To access about _**testing data**_ for killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
 
 ## Most-recent progress (within the last year)
 **2022**
