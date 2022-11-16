@@ -73,8 +73,9 @@ Data export from the real-time data collective, [Acartia](https://acartia.io), t
 The Southern Resident killer whales are focused on Pacific salmon as their primary prey source, especially large Chinook salmon returning to the big rivers of British Columbia (the Fraser) and Washington (the Columbia). Information about the marine distribution of salmon or the timing of their return to these rivers can help contextualize the acoustic and visual observations of SRKWs across their range -- from northern California to Alaska.
 
 Here are some sources of salmon data that could provide context for SRKW presence and movement observations:
-* [Albion Chinook test fishery](https://www.pac.dfo-mpo.gc.ca/fm-gp/fraser/docs/commercial/albionchinook-quinnat-eng.html) on the Fraser River
-* [Bonneville dam Chinook counts](https://idfg.idaho.gov/fish/chinook/dam-counts) on the Columbia River
+* Fraser River: [Albion Chinook test fishery](https://www.pac.dfo-mpo.gc.ca/fm-gp/fraser/docs/commercial/albionchinook-quinnat-eng.html) about 50 km from the river mouth.
+* Columbia River: [Bonneville dam Chinook counts](https://idfg.idaho.gov/fish/chinook/dam-counts) about 220 km from the river bar.
+* Puget Sound: [WDFW commercial test fisheries](https://wdfw.wa.gov/fishing/commercial/salmon/test-fisheries) at 3 locations as of 2022 | WDFW recreational creel reports?
 * [Shared salmon sheet](https://docs.google.com/spreadsheets/d/1mVJvsKnA1EiTn5zQZwo94pQA8U9CEtZfHBIKlDNxQ4E/edit#gid=1329696763)
 * Other ideas: Elwha or Kalamath rivers where dams have recently been removed?
 
