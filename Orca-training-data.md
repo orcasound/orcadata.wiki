@@ -64,7 +64,7 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
 # Closed or restricted data sources
 
 
-## Non-Orcasound labeled data sources (not yet open, or licensing unclear)
+## Non-Orcasound data sources (not yet open, or licensing unclear; un/labeled)
 
 * SRKWs
   * Orca Behavior Institute (Monika Wieland), historic data from cabled Lime Kiln State Park 
@@ -80,8 +80,9 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
       * [OrcaSPOT repo](https://github.com/ChristianBergler/ORCA-SPOT) (Python code)
       * [OrcaSPOT publication](https://www.nature.com/articles/s41598-019-47335-w) (2019)
     * Rachel Cheng mentioned referencing Steven Ness thesis for description of the Orchive data set, but said they received ~500 call labels that Paul & Helena used to train volunteers to recognize NRKW signals. We wondered but did not yet clarify which clans and matrilines are represented in those labels.
+  * [Cetacean Research Technology recordings of Springer] (https://www.cetaceanresearch.com/sounds/springer-sounds.html) (A-pod juvenile A73, aka Springer) by Joe Olson between Seattle and Vashon Island near the ferry lanes. 19 January 2002 recordings when she was isolated from her natal pod in Puget Sound (believed to be the first recordings ever of an individual wild killer whale); exactly after her successful return to the NRKW community on 14 July 2002, Joe again recorded A73 -- this time on 14 July 2007 in Johnstone Strait, accompanied by other members of her extended family belonging to the A8, A11, and A12 subpods. ([2023 archive of CRT page and audio files](https://www.orcasound.net/data/others/CRT/))
+  * David Bain recordings of A73 in Puget Sound during winter/spring, 2002?
   * [Pacific Wild unlabeled archive](https://soundcloud.com/pacificwild0) (Soundcloud), cabled near-shore hydrophones in central B.C., near Bella Bella.
-  * [CRT recordings of Springer](https://www.cetaceanresearch.com/sounds/springer-sounds.html) aka A73, a juvenile NRKW discovered near Seattle in 2002 and eventually returned to her pod. (Joe Olson, 19 January 2002, between Seattle and Vashon Island near the ferry lanes)
 * Alaska residents
   * OrcaCNN (Dan Olsen), many recordings from autonomous and boat-based hydrophone recording systems
 * Bigg's (transients)
