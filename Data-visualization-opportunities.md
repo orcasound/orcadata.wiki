@@ -1,4 +1,6 @@
-Here we offer Orcasound data products that data scientists and bioacousticians may enjoy visualizing and analyzing. Acoustic bouts define a time series of valuable signals in the Orcasound audio data streams. Human and machine detections indicate when community scientists or automated algorithms hear signals of interest while listening to Orcasound live audio streams. 
+Here we offer Orcasound data products that data scientists and bioacousticians may enjoy visualizing and analyzing. Acoustic bouts define a time series of valuable signals in the Orcasound audio data streams. Human and machine detections indicate when community scientists or automated algorithms hear signals of interest while listening to Orcasound live audio streams. Environmental observations that contextualize acoustic detections include Pacific salmon monitoring data. User data comes in many forms and helps measure the conservation effectiveness of Orcasound apps, as well as guiding our user-centered design process.
+
+Many of the fruits of our collaborations using Orcasound's open data are being shared in the [orcaviz](https://github.com/orcasound/orcaviz) repo.
 
 # Acoustic bouts
 
