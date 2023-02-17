@@ -22,7 +22,9 @@ NOTE: To access these data you cannot use a browser. Instead note the URL and us
       * Wiki synopsis page for OrcaAL in prep...
 
   * Unlabeled continuous recordings
+    * [Orcasound bioacoustic bouts](https://orcasound.net/data/product/biophony/SRKW/bouts/)
     * Sept 27, 2017 ([24 hrs of continuous 5-min WAV files](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27-OS-continuous-wavs), with [4 hours containing SRKW signals](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox/2017-09-27_OS_SRKW-wav))
+    * 25-27 October, 1997: historic recordings of SRKWs from a 1997 event in Dyes Inlet. The recording was provided courtesy of Dr. John Ford from his archives, and was made some 25 years ago by staff of the [Center for Whale Research](https://www.whaleresearch.com/) (CWR) -- an organizational member of [Orcasound](https://orcasound.net/join). These raw audio data are being shared with permission from the CWR Research Director, Dr. Michael Weiss. WAV format via [AWS S3](https://s3.console.aws.amazon.com/s3/buckets/acoustic-sandbox?region=us-west-2&prefix=data-audio-raw/center-for-whale-research/KWSR_1997-10-25_Dyes-Inlet_via-John-Ford/) or [Quilt](https://open.quiltdata.com/b/acoustic-sandbox/tree/data-audio-raw/center-for-whale-research/KWSR_1997-10-25_Dyes-Inlet_via-John-Ford/).
     
   * Southern Resident Killer Whale (SRKW) call catalog (John Ford, 1989; supplemented by Rich Osborne)
     * [Orcasound archive w/o human narration](http://www.orcasound.net/data/product/biophony/SRKW/call-catalog/no-narration_flac+mp3+ogg+spectrograms/)
