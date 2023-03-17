@@ -44,7 +44,7 @@ Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio
 - Codec: [FLAC](https://xiph.org/flac/)
 - Channels: 1
 - Sample Rate: 44.1 kHz
-- Filelist: [URI](s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/flac_files/) | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/flac_files/) via Quilt
+- Filelist: s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/flac_files/ | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/flac_files/) via Quilt
   - [211026-133018-OS-humpback-47min-clip.flac](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/flac_files/211026-133018-OS-humpback-47min-clip.flac) (175.3 MB)
   - [OS_10_03_2021_19_34_00_.flac](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/flac_files/OS_10_03_2021_19_34_00_.flac) (160.3 MB)
   - [OS_10_28_2021_18_54_00_.flac](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/flac_files/OS_10_28_2021_18_54_00_.flac) (150.5 MB)
@@ -60,7 +60,7 @@ Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio
 - Annotator: Emily Vierling
 - Method (manual or semi-manual): manual
 - Detector (if applicable): N/A
-- Filelist: [URI](s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/) | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/) via Quilt
+- Filelist: (s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/) | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/) via Quilt
 - Granularity (call, file, encounter): non-song vocalization
 - Resolution (species, ecotype, call type, etc.): species; possibly individual(s) in some cases, depending on sightings data
 - Columns (for each column provide description of content and possible values):
@@ -73,5 +73,5 @@ Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio
 
 ## Pre-processed deep/machine learning data set
 
-We are also sharing the training data ([URI](s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_Processed/) | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_Processed/) via Quilt)that Val developed based on Emily's work. It includes fixed-window audio clips and associated spectrograms. Preliminary documentation of his efforts can be found in the [signal-annotation Github repo](https://github.com/orcasound/signal-annotation). 
+We are also sharing the training data (s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_Processed/) | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_Processed/) via Quilt)that Val developed based on Emily's work. It includes fixed-window audio clips and associated spectrograms. Preliminary documentation of his efforts can be found in the [signal-annotation Github repo](https://github.com/orcasound/signal-annotation). 
 
