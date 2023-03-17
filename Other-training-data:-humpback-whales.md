@@ -60,7 +60,7 @@ Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio
 - Annotator: Emily Vierling
 - Method (manual or semi-manual): manual
 - Detector (if applicable): N/A
-- Filelist: (s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/) | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/) via Quilt
+- Filelist: s3://acoustic-sandbox/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/ | [URL](https://open.quiltdata.com/b/acoustic-sandbox/tree/humpbacks/Emily-Vierling-Orcasound-data/Em_HW_data/Annotations/) via Quilt
 - Granularity (call, file, encounter): non-song vocalization
 - Resolution (species, ecotype, call type, etc.): species; possibly individual(s) in some cases, depending on sightings data
 - Columns (for each column provide description of content and possible values):
