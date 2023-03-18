@@ -23,7 +23,29 @@ The 12 signal types in version 1.0 of this humpback signal dictionary are:
 
 ## Labeled data overview & attribution
 
-Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio data from 3 days during October 03-28, 2021. These labeled data are part of Orcasound's AWS open data registry and are freely available under Orcasound's Creative Commons license ([CC BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/4.0/)). Please attribute any use of the dictionary and/or labeled data to: "Emily Vierling, 2022, Orcasound" with a link back to [orcasound.net](https://orcasound.net).
+Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio data from 3 days during October 03-28, 2021. These labeled data are part of Orcasound's AWS open data registry and are freely available under Orcasound's Creative Commons license ([CC BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/4.0/)). ***Please attribute any use of the dictionary and/or labeled data to: "Emily Vierling, 2022, Orcasound" with a link back to [orcasound.net](https://orcasound.net).***
+
+## Annotation procedure details
+
+Emily used RavenPro for her annotation of Orcasound data as she was already familiar with the software from analysis of OrcaLab data. Orcasound now recommends open source tools like [Audacity](https://www.audacityteam.org/) or the HALLO annotation tool for annotation tasks.
+
+***Q&A***
+
+1. Did you annotate every audible/visible humpback sound in the recordings, or only the "good" ones, or only the ones you felt confident about, or only the ones detected by some algorithm?
+
+I manually annotated every signal that was audibly clear and could be seen clearly on a spectrogram, so ones that I felt very confident about. I also tried to avoid, to the best of my ability, signals that were in the midst of a lot of background noise or had clipping in order to make sure they were of high quality. 
+
+2. Were there other, biological sounds in the files that you did not annotate? For example, killer whales, or fish? (If so, could you let us know which?) 
+
+There were some occasional fish 'burps' in the recordings that I did not annotate. I listened quite closely while I was annotating and was able to discern those from the humpback calls, and if I wasn't 100% sure it was a humpback call, I didn't include them as an annotation. There were some non-biological signals that showed up on the spectrogram that I did not annotate as well (hydrophone contact sounds, loud water conditions, etc.). 
+
+3. Did you draw the annotation boxes 'snuggly' around the calls? (i.e. as tight as possible while still including the entire call)
+
+I drew the annotation boxes from the very beginning of the call to the end of it (where it was visible on the spectrogram) which encapsulated the entirety of the call, so boxing was as close as possible. 
+
+4. Where was the hydrophone data recorded? (I assume Orcasound node, but want to make sure)
+
+All of the hydrophone data was recorded from the Orcasound Lab location. See below for more metadata, including site coordinates.
 
 ## Audio and annotation metadata
 
