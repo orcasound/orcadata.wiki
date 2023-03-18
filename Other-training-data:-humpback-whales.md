@@ -31,19 +31,19 @@ Emily used RavenPro for her annotation of Orcasound data as she was already fami
 
 ***Q&A***
 
-1. Did you annotate every audible/visible humpback sound in the recordings, or only the "good" ones, or only the ones you felt confident about, or only the ones detected by some algorithm?
+1. ***Did you annotate every audible/visible humpback sound in the recordings, or only the "good" ones***, i.e. only the ones you felt confident about, or only the ones detected by some algorithm?
 
 I manually annotated every signal that was audibly clear and could be seen clearly on a spectrogram, so ones that I felt very confident about. I also tried to avoid, to the best of my ability, signals that were in the midst of a lot of background noise or had clipping in order to make sure they were of high quality. 
 
-2. Were there other, biological sounds in the files that you did not annotate? For example, killer whales, or fish? (If so, could you let us know which?) 
+2. ***Were there other, biological sounds in the files that you did not annotate?*** For example, killer whales, or fish? (If so, could you let us know which?) 
 
 There were some occasional fish 'burps' in the recordings that I did not annotate. I listened quite closely while I was annotating and was able to discern those from the humpback calls, and if I wasn't 100% sure it was a humpback call, I didn't include them as an annotation. There were some non-biological signals that showed up on the spectrogram that I did not annotate as well (hydrophone contact sounds, loud water conditions, etc.). 
 
-3. Did you draw the annotation boxes 'snuggly' around the calls? (i.e. as tight as possible while still including the entire call)
+3. ***Did you draw the annotation boxes 'snuggly' around the calls?*** (i.e. as tight as possible while still including the entire call)
 
 I drew the annotation boxes from the very beginning of the call to the end of it (where it was visible on the spectrogram) which encapsulated the entirety of the call, so boxing was as close as possible. 
 
-4. Where was the hydrophone data recorded? (I assume Orcasound node, but want to make sure)
+4. ***Where was the hydrophone data recorded?***
 
 All of the hydrophone data was recorded from the Orcasound Lab location. See below for more metadata, including site coordinates.
 
