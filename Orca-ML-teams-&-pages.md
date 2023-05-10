@@ -7,7 +7,7 @@ These pages contain detailed documentation of distinct machine learning efforts.
 
 * Detecting sounds other than orca calls on the realtime stream.
    * humpback calls 
-
+       * some progress has been done applying a trained algorithm (see [discussion](https://github.com/orcasound/orca-action-workflow/issues/14)), but requires verification, possibly with some training data from the [Humpback catalogue]()
    * orca echolocation clicks
    * ships 
 
