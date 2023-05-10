@@ -13,6 +13,6 @@ These pages contain detailed documentation of distinct machine learning efforts.
    * ships 
       * a small subset of ship annotations exist on the S3 bucket extracted from the OrcaHello annotations:
          * `s3://acoustic-sandbox/acoustic-separation/dataset/`
-      * you can look at the [ambiend-noise-analysis](https://github.com/orcasound/ambient-sound-analysis) project focusing on extracting power spectrum stats to characterize ambient noise
+      * you can look at the [ambient-noise-analysis](https://github.com/orcasound/ambient-sound-analysis) project focusing on extracting power spectrum stats to characterize ambient noise
 
 There are a variety of other sounds in the orcasound stream that we can build classifiers for. For some of them the training data is not rich so we can start with existing algorithms and see where the go wrong by applying them to the current data stream. For that we have started building an infrastructure to apply any sort of algorithms to the raw data through [Github Actions](https://github.com/features/actions) You can start by looking at this [issue](https://github.com/orcasound/orcagsoc/issues/33).
