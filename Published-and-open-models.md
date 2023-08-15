@@ -25,7 +25,7 @@ Summary of published and open models related to acoustic signals from killer wha
 # Northern Resident Killer Whale (NRKW) models
 
 * Deeke?
-* Bergler pubs and repos?
+* [Christian Bergler ORCA-SPOT & other Github repos](https://github.com/ChristianBergler)
 
 
 
