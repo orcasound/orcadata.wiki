@@ -79,7 +79,7 @@ Here are some sources of salmon data that could provide context for SRKW presenc
 * Columbia River: [Bonneville dam Chinook counts](https://idfg.idaho.gov/fish/chinook/dam-counts) about 220 km from the river bar.
 * Puget Sound: [WDFW commercial test fisheries](https://wdfw.wa.gov/fishing/commercial/salmon/test-fisheries) at 3 locations as of 2022 | WDFW recreational creel reports?
 * [Shared salmon sheet](https://docs.google.com/spreadsheets/d/1mVJvsKnA1EiTn5zQZwo94pQA8U9CEtZfHBIKlDNxQ4E/edit#gid=1329696763)
-* Other ideas: Elwha or Kalamath rivers where dams have recently been removed?
+* [Other ideas](https://github.com/orgs/salish-sea/projects/1?pane=issue&itemId=19450403): Elwha or Kalamath rivers where dams have recently been removed?
 
 
 
