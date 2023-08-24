@@ -21,6 +21,10 @@ The 12 signal types in version 1.0 of this humpback signal dictionary are:
 11. Shriek
 12. Chirp
 
+### Other sources of humpback song and call recordings
+
+1. Fournet et al., 2018 [digital supplement](https://www.nature.com/articles/s41598-018-31527-x#Sec8) WAV files ( [1](https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-018-31527-x/MediaObjects/41598_2018_31527_MOESM2_ESM.wav) | [2](https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-018-31527-x/MediaObjects/41598_2018_31527_MOESM3_ESM.wav) | [3](https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-018-31527-x/MediaObjects/41598_2018_31527_MOESM4_ESM.wav) | [4](https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-018-31527-x/MediaObjects/41598_2018_31527_MOESM5_ESM.wav) ). Scott Veirs interprets these via Emily's catalogue as, respectively: (1) quickly repeated Whups; (2) distorted Whups (i.e. signal receive level saturated a hydrophone recording system); (3) two short Whups, about 5 seconds apart; (4) Whup-like sounds that are extended, like slow water droplet sounds.
+
 ## Labeled data overview & attribution
 
 Emily's annotated data includes ~9,000 labels and is based on ~YY hours of audio data from 3 days during October 03-28, 2021. These labeled data are part of Orcasound's AWS open data registry and are freely available under Orcasound's Creative Commons license ([CC BY-NC-SA](http://creativecommons.org/licenses/by-nc-sa/4.0/)). ***Please attribute any use of the dictionary and/or labeled data to: "Emily Vierling, 2022, Orcasound" with a link back to [orcasound.net](https://orcasound.net).***
