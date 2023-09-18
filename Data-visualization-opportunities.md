@@ -74,7 +74,7 @@ Data export from the real-time data collective, [Acartia](https://acartia.io), t
 
 The best yet of aggregated tracks from sighting and listening networks:
 
-1. 9/17/23: Near strike of CRC-20243 by Bremerton ferry!
+1. 9/17/23: Near strike of [humpback CRC-20243](https://happywhale.com/individual/80340) by Bremerton ferry!
 2. 9/16/23: Sat with T65As and T37/137 groups tracked in Puget Sound, including Thea Foss waterway incursion
 3. 9/11-13/23: J pod transit of Haro, then 2 days in Puget Sound
 4. ~7 days at end of Aug/first days of Sep: T65As deep in south Puget Sound, then Hood Canal; previously they were in San Juans (but not all Facebook threads were georeferenced...)
