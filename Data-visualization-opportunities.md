@@ -62,7 +62,7 @@ Un/moderated output from the real-time inference system (Azure-based CosmosDB da
 
 # Marine animal location
 
-Data export from the real-time data collective, [Acartia](https://acartia.io), that spans the range of the endangered Southern Resident Killer  Whales (from northern California to northern British Columbia). Please take note of the Creative Commons license and attribution guidance within the [Acartia community guidelines](https://acartia.io/register).
+Orcasound bioacoustic events can be contextualized and analyzed with marine animal locations from the real-time data collective, [Acartia](https://acartia.io). The collective spans the range of the endangered Southern Resident Killer  Whales -- from northern California to northern British Columbia. When creating derivative works from the spatial data, please take note of the Creative Commons license and attribution guidance within the [Acartia community guidelines](https://acartia.io/register).
 
 ## 22 April 2022 data dump
 
