@@ -70,6 +70,14 @@ Data export from the real-time data collective, [Acartia](https://acartia.io), t
 * [.csv file](https://orcasound.net/data/raw/animal-locations/acartia-export-220421.csv) (5.5 MB)
 * [Google sheet](https://docs.google.com/spreadsheets/d/1EMegqhGAY-xHt8oaMODYHd3ErDDpsw531CtW2cU5X54/edit?usp=sharing)
 
+## 2023 exceptional tracks
+
+The best yet of aggregated tracks from sighting and listening networks:
+
+1. 9/16/23: Sat with T65As and T37/137 groups tracked in Puget Sound, including Thea Foss waterway incursion
+2. 9/11-13/23: J pod transit of Haro, then 2 days in Puget Sound
+3. ~7 days at end of Aug/first days of Sep: T65As deep in south Puget Sound, then Hood Canal; 
+
 # Pacific Salmon data
 
 The Southern Resident killer whales are focused on Pacific salmon as their primary prey source, especially large Chinook salmon returning to the big rivers of British Columbia (the Fraser) and Washington (the Columbia). Information about the marine distribution of salmon or the timing of their return to these rivers can help contextualize the acoustic and visual observations of SRKWs across their range -- from northern California to Alaska.
