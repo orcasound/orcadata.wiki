@@ -10,6 +10,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress (within the last year)
 **2023**
+* Oct: [Beta testing of v3 Orcasound web app](https://beta.orcasound.net), including annotation categories: whale, vessel, & other. Extraction of example tracks for SRKWs, Bigg's KWs, and humpbacks from the Acartia data cooperative.
 * Sep: Microsoft hackathon doubles number of network nodes being monitored by OrcaHello; begins work on classifier for humpback non-song vocalization. 
 * Aug: Repair of Sunset Bay hydrophone streaming system. HALLO team finalizing new online catalogue for SRKW calls. Lucy/Paul share Discord for Salish Sea bioacoustic discussions. 
 * Jul: Testing audio stream performance from new node at the Marine Science and Technology (MaST) Center. Ze updates [Orca-Eye-Aye repo README](https://github.com/orcasound/orca-eye-aye). Paul leads beta-launch of new human classification UI (whale, vessel, other icons) in Orcasound web app in preparation for September launch of v3.
