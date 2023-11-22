@@ -78,12 +78,13 @@ Thanks to Rachel, Marla, Serena, and Alisa at Orca Network for suggesting some o
 
 1. 9/17/23: Near strike of [humpback CRC-20243](https://happywhale.com/individual/80340) by Bremerton ferry!
 2. 9/16/23: Sat with T65As and T37/137 groups tracked in Puget Sound, including Thea Foss waterway incursion
-3. 9/11-13/23: J pod transit of Haro, then 2 days in Puget Sound (or subsequent
+3. 9/11-13/23: J pod transits Haro Strait, then spends 2 days in Puget Sound in first fall visit
 4. ~7 days at end of Aug/first days of Sep: T65As deep in south Puget Sound, then Hood Canal; previously they were in San Juans (but not all Facebook threads were georeferenced...)
 5. T99s within Dyes Inlet for 5 days in 2023
 
 Other general challenges and ideas for visualizing Acartia data:
 
+* Focus on movement one pod -- e.g [J pod's fall visits to Puget Sound](https://docs.google.com/document/d/1yR3dCg_kaByygUD7R71y5R8zi6fBbgpdU7oNFUR8p1g/edit#heading=h.uygonhtuikz7)) -- and compute speeds, tortuosity, other stats; study consistency of movement patterns and annual timing; build pod-specific forecast model for orcamap-react; etc...
 * Focus in on the Bigg's matrilines that have frequented Puget Sound proper the most in recent years, e.g. the T65As or T137s
 * Focus on one location, like Purdy Bridge and examine use by KW occurrence and movement there over years or decades. For example, in 2023 the T65As went under the bridge (a rare event historically).
 * Test how recent tracks compare with historic ones (e.g. by geo-referencing past events from Orca Network report archive](https://indigo-ukulele-jm29.squarespace.com/sightings-report-archive). One idea from Rachel was the April 2016 (pre-Acartia) event with 11 members of J pod going back and forth along the east side of Whidbey Island (for multiple days?)
