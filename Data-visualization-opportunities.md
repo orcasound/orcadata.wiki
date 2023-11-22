@@ -64,15 +64,9 @@ Un/moderated output from the real-time inference system (Azure-based CosmosDB da
 
 Orcasound bioacoustic events can be contextualized and analyzed with marine animal locations from the real-time data collective, [Acartia](https://acartia.io). The collective spans the range of the endangered Southern Resident Killer  Whales -- from northern California to northern British Columbia. When creating derivative works from the spatial data, please take note of the Creative Commons license and attribution guidance within the [Acartia community guidelines](https://acartia.io/register).
 
-## 22 April 2022 data dump
-
-* 23,500 rows of (x,y,t…) from acoustic or visual observations of various marine species (SRKWs, Bigg’s KW, humpbacks)
-* [.csv file](https://orcasound.net/data/raw/animal-locations/acartia-export-220421.csv) (5.5 MB)
-* [Google sheet](https://docs.google.com/spreadsheets/d/1EMegqhGAY-xHt8oaMODYHd3ErDDpsw531CtW2cU5X54/edit?usp=sharing)
-
 ## 2023 exceptional tracks
 
-The best yet of aggregated tracks from sighting and listening networks:
+**The best yet of aggregated tracks from sighting and listening networks:**
 
 Thanks to Rachel, Marla, Serena, and Alisa at Orca Network for suggesting some of these!
 
@@ -82,7 +76,9 @@ Thanks to Rachel, Marla, Serena, and Alisa at Orca Network for suggesting some o
 4. ~7 days at end of Aug/first days of Sep: T65As deep in south Puget Sound, then Hood Canal; previously they were in San Juans (but not all Facebook threads were georeferenced...)
 5. T99s within Dyes Inlet for 5 days in 2023
 
-Other general challenges and ideas for visualizing Acartia data:
+## Emerging challenges and opportunities
+
+**Other problems to tackle and ideas for visualizing Acartia data:**
 
 * Focus on movement one pod -- e.g [J pod's fall visits to Puget Sound](https://docs.google.com/document/d/1yR3dCg_kaByygUD7R71y5R8zi6fBbgpdU7oNFUR8p1g/edit#heading=h.uygonhtuikz7)) -- and compute speeds, tortuosity, other stats; study consistency of movement patterns and annual timing; build pod-specific forecast model for orcamap-react; etc...
 * Focus in on the Bigg's matrilines that have frequented Puget Sound proper the most in recent years, e.g. the T65As or T137s
@@ -91,6 +87,12 @@ Other general challenges and ideas for visualizing Acartia data:
 * Compare all vs trusted observer data for unusual species over the full range of Orca Network reports (2001-present)
 * Study how J+K+L _pods_ comes together and/or separate? (visualization challenge of merging or bifurcating tracks)
 * Visualize "splits" and "rejoins" of _individuals or sub-groups_ from their matriline and/or pod (e.g. Indy)
+
+## 22 April 2022 data dump
+
+* 23,500 rows of (x,y,t…) from acoustic or visual observations of various marine species (SRKWs, Bigg’s KW, humpbacks)
+* [.csv file](https://orcasound.net/data/raw/animal-locations/acartia-export-220421.csv) (5.5 MB)
+* [Google sheet](https://docs.google.com/spreadsheets/d/1EMegqhGAY-xHt8oaMODYHd3ErDDpsw531CtW2cU5X54/edit?usp=sharing)
 
 # Pacific Salmon data
 
