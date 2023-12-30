@@ -70,11 +70,13 @@ Orcasound bioacoustic events can be contextualized and analyzed with marine anim
 
 Thanks to Rachel, Marla, Serena, and Alisa at Orca Network for suggesting some of these!
 
-1. 9/17/23: Near strike of [humpback CRC-20243](https://happywhale.com/individual/80340) by Bremerton ferry!
-2. 9/16/23: Sat with T65As and T37/137 groups tracked in Puget Sound, including Thea Foss waterway incursion
-3. 9/11-13/23: J pod transits Haro Strait, then spends 2 days in Puget Sound in first fall visit
-4. ~7 days at end of Aug/first days of Sep: T65As deep in south Puget Sound, then Hood Canal; previously they were in San Juans (but not all Facebook threads were georeferenced...)
-5. T99s within Dyes Inlet for 5 days in 2023
+0. 12/23-28/23: J pod spends 5 days in Puget Sound and welcomes J60, a new male calf
+1. 12/14-29+/23: Humpback yearling spends 2+ weeks in Dalco Passage
+2. 9/17/23: Near strike of [humpback CRC-20243](https://happywhale.com/individual/80340) by Bremerton ferry!
+3. 9/16/23: Sat with T65As and T37/137 groups tracked in Puget Sound, including Thea Foss waterway incursion
+4. 9/11-13/23: J pod transits Haro Strait, then spends 2 days in Puget Sound in first fall visit
+5. ~7 days at end of Aug/first days of Sep: T65As deep in south Puget Sound, then Hood Canal; previously they were in San Juans (but not all Facebook threads were georeferenced...)
+6. T99s within Dyes Inlet for 5 days in 2023
 
 ## Emerging challenges and opportunities
 
