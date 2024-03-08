@@ -90,7 +90,7 @@ Thanks to Rachel, Marla, Serena, and Alisa at Orca Network for suggesting some o
 * Study how J+K+L _pods_ comes together and/or separate? (visualization challenge of merging or bifurcating tracks)
 * Visualize "splits" and "rejoins" of _individuals or sub-groups_ from their matriline and/or pod (e.g. Indy)
 
-## 07 March 2023 data dump
+## 07 March 2024 data dump
 
 * 37,000 rows of (x,y,t…) from acoustic or visual observations of various marine species (SRKWs, Bigg’s KW, humpbacks)
 * [.csv file](https://orcasound.net/data/raw/animal-locations/acartia-export-240307.csv) (8.0 MB)
