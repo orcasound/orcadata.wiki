@@ -64,9 +64,11 @@ Un/moderated output from the real-time inference system (Azure-based CosmosDB da
 
 Orcasound bioacoustic events can be contextualized and analyzed with marine animal locations from the real-time data collective, [Acartia](https://acartia.io). The collective spans the range of the endangered Southern Resident Killer  Whales -- from northern California to northern British Columbia. When creating derivative works from the spatial data, please take note of the Creative Commons license and attribution guidance within the [Acartia community guidelines](https://acartia.io/register).
 
-## 2023 exceptional tracks
+## Exceptional tracks
 
 **The best yet of aggregated tracks from sighting and listening networks:**
+
+### 2023
 
 Thanks to Rachel, Marla, Serena, and Alisa at Orca Network for suggesting some of these!
 
@@ -77,6 +79,10 @@ Thanks to Rachel, Marla, Serena, and Alisa at Orca Network for suggesting some o
 4. 9/11-13/23: J pod transits Haro Strait, then spends 2 days in Puget Sound in first fall visit
 5. ~7 days at end of Aug/first days of Sep: T65As deep in south Puget Sound, then Hood Canal; previously they were in San Juans (but not all Facebook threads were georeferenced...)
 6. T99s within Dyes Inlet for 5 days in 2023
+
+### 2024
+
+0. 3/15: ~12-hour/80-km Bigg's killer whale track (T46s and T124Ds, including Thor and Strider; 07:55 acoustic detection at Sunset Bay to 19:30 visual observation in Dalco Passage)
 
 ## Emerging challenges and opportunities
 
