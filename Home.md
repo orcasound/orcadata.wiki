@@ -8,7 +8,14 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * To learn about _**training data**_ for killer whales, check out the [Orca training data](https://github.com/orcasound/orcadata/wiki/Orca-training-data).
 * To access about _**testing data**_ for killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
 
-## Most-recent progress (within the last year)
+## Most-recent progress
+**2024**
+* Sep: Microsoft hackathon (9/16-18) to improve the OrcaHello (AI for detection of orca calls)
+* Aug: Exceptional tracks of 2023 released as a new visualization challenge via the orcaviz repository
+* Jun: Max Bolen publishes a new [open catalog of SRKW echolocation clicks](https://www.orcasound.net/portfolio/srkw-click-catalog/)
+* Apr: [Link to Orcasound listener report page](https://live.orcasound.net/reports) now provided in annotation submission modal of the [v3 live-listening web app](https://live.orcasound.net/listen); reports can also be accessed via the [Orcasound Graphiql Playground](https://github.com/orcasound/orcasite/wiki/Administration-guide#how-to-play-in-the-graphical-playground)
+* Feb: Lucy Day (winter 2024) publishes [open catalog of seven types of whistles made by SRKWs](https://orcasound.net/data/product/biophony/SRKW/whistle-catalog/latest.html)
+ 
 **2023**
 * Nov: Launch of v3 live listening app (540 category tags in first month, reviewable via [reports list](https://live.orcasound.net/reports)). 5th entrance of SRKWs into Puget Sound (15 new bouts recorded). Onboarding intern Lucy Day to build open SRKW whistle catalog & labeled data in Jan, 2024.
 * Oct: [Beta testing of v3 Orcasound web app](https://beta.orcasound.net), including annotation categories: whale, vessel, & other. Extraction of example tracks for SRKWs, Bigg's KWs, and humpbacks from the Acartia data cooperative. Onboarding Ayushman Tripathi to orcamap project.
