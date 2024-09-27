@@ -10,8 +10,9 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress
 **2024**
-* Sep: Microsoft hackathon (9/16-18) to improve the OrcaHello (AI for detection of orca calls)
-* Aug: Exceptional tracks of 2023 released as a new visualization challenge via the orcaviz repository
+* Oct: Exceptional tracks of 2023 released as a new visualization challenge via the orcaviz repository
+* Sep: Microsoft hackathon (9/16-18) deploys OrcaHello (AI for detection of orca calls) on all current nodes and improves both documentation/onboarding and process for retraining. UW-led Distributed Acoustic Sensing (DAS) project prepares for first experiments in Puget Sound. Bret Nestor creates [SRKW-DORI](https://huggingface.co/DORI-SRKW). Orcasound shifts from Slack to [Zulip](https://orcasound.zulipchat.com/) and makes #bioacoustics-analysis and #ai4orcas-orcahello channels public (web-readable without an account).
+* Aug: Orcasound data migragtion begins from old S3 buckets to new Amazon-sponsored S3 buckets. 
 * Jun: Max Bolen publishes a new [open catalog of SRKW echolocation clicks](https://www.orcasound.net/portfolio/srkw-click-catalog/)
 * Apr: [Link to Orcasound listener report page](https://live.orcasound.net/reports) now provided in annotation submission modal of the [v3 live-listening web app](https://live.orcasound.net/listen); reports can also be accessed via the [Orcasound Graphiql Playground](https://github.com/orcasound/orcasite/wiki/Administration-guide#how-to-play-in-the-graphical-playground)
 * Feb: Lucy Day (winter 2024) publishes [open catalog of seven types of whistles made by SRKWs](https://orcasound.net/data/product/biophony/SRKW/whistle-catalog/latest.html)
