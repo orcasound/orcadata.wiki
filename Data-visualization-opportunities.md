@@ -12,9 +12,13 @@ The primary focus is on SRKW bouts, but our archive includes bouts of signals fr
 
 # Human detections
 
-## 15 May 2021 data clip (~2000 rows)
-
 Version 2 of the live-listening web app offered an interactive feature to community scientists: a button to select whenever they heard anything interesting. Free text annotations were stored along with a datetime stamp (the time at which the tag was submitted). The datetime stamps in the database (and exported snapshots below) are stored in the UTC time zone. (Note that in the administrator UI of orcasite the timestamps are converted to and displayed in the local time zone -- e.g. Pacific Standard Time, or PST, for the Orcasound network which is based in Washington State, U.S.A.)
+
+## Programmatic access via the Orcasound API
+
+In 2024, Skander surfaced this view of the human detection stream as a public resource -- [live.orcasound.net/reports](https://live.orcasound.net/reports) -- data which can also be accessed via an open API. If you'd like to learn more about this method of acquiring real time or historic human detections, please see Orcasound's adminstrative wiki, specifically [How to play in the graphical playground](https://github.com/orcasound/orcasite/wiki/Administration-guide#how-to-play-in-the-graphical-playground).
+
+## 15 May 2021 data clip (~2000 rows)
 
 This is a ~9-month clip of the Heroku-hosted PostgreSQL database that holds these human detections. It was generated and analyzed in a preliminary fashion during a DemocracyLab hackathon associated with Western Governors' University. The students have provided some tips on ingesting and processing these data in the [hackathon project Google doc](https://docs.google.com/document/d/1Aom_cYUdhuSj42xdlR8uc3wIxeJklOLVvmowNMklTgc/edit#heading=h.bgvz2zc951i8).
 
