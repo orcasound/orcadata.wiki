@@ -9,10 +9,20 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 * To access about _**testing data**_ for killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
 
 ## Most-recent progress
+
+**2025**
+* Apr: Beta launch of Orcasound user accounts to provide (optional) attribution for listening, labeling, and moderation effort.
+* Mar: Beta launch of bout UI within Orcasound web app for defining start/end times of acoustic events in 3 categories: whale, vessel, other. The plan is to strengthen labels within each event through collaborative annotation tools like MAIPL.
+* Feb: Patrick and Bruno continue re-engineering and retraining of the OrcaHello real time inference system. Carsen and Dipti begin planning for echolocation labeling effort and eventual development of a click detector for Orcasound (starting with SRKWs, but possibly including Bigg's orcas).
+* Jan: Peter Abrahamsen begins integration of Acartia and iNaturalist spatial data, in part to contextualize Orcasound bioacoustic bouts.
+
 **2024**
-* Oct: Exceptional tracks of 2023 released as a new visualization challenge via the orcaviz repository
+* Dec: Vacations!
+* Nov: Bret Nestor continues developing models and training sets which include Orcasound open data archives. See his [DORI - Dataset for Orca Resident Interpretation](https://huggingface.co/DORI-SRKW) project...
+
+* Oct: Patrick and Bruno plan re-engineering and retraining of OrcaHello system.
 * Sep: Microsoft hackathon (9/16-18) deploys OrcaHello (AI for detection of orca calls) on all current nodes and improves both documentation/onboarding and process for retraining. UW-led Distributed Acoustic Sensing (DAS) project prepares for first experiments in Puget Sound. Bret Nestor creates [SRKW-DORI](https://huggingface.co/DORI-SRKW). Orcasound shifts from Slack to [Zulip](https://orcasound.zulipchat.com/) and makes #bioacoustics-analysis and #ai4orcas-orcahello channels public (web-readable without an account).
-* Aug: Orcasound data migragtion begins from old S3 buckets to new Amazon-sponsored S3 buckets. 
+* Aug: Orcasound data migragtion begins from old S3 buckets to new Amazon-sponsored S3 buckets. Liana publishes [HuggingFace version of Emily's labeled dataset for humpback whale non-song vocalizations](https://github.com/orcasound/signals-humpback)
 * Jun: Max Bolen publishes a new [open catalog of SRKW echolocation clicks](https://www.orcasound.net/portfolio/srkw-click-catalog/)
 * Apr: [Link to Orcasound listener report page](https://live.orcasound.net/reports) now provided in annotation submission modal of the [v3 live-listening web app](https://live.orcasound.net/listen); reports can also be accessed via the [Orcasound Graphiql Playground](https://github.com/orcasound/orcasite/wiki/Administration-guide#how-to-play-in-the-graphical-playground)
 * Feb: Lucy Day (winter 2024) publishes [open catalog of seven types of whistles made by SRKWs](https://orcasound.net/data/product/biophony/SRKW/whistle-catalog/latest.html)
