@@ -18,7 +18,7 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 **2024**
 * Dec: Vacations!
-* Nov: Bret Nestor continues developing models and training sets which include Orcasound open data archives. See his [DORI - Dataset for Orca Resident Interpretation](https://huggingface.co/DORI-SRKW) project...
+* Nov: [Bret Nestor](https://www.cs.toronto.edu/~bretnestor/about.html) continues developing models and training sets which include Orcasound open data archives within the [DORI - Dataset for Orca Resident Interpretation](https://huggingface.co/DORI-SRKW) project...
 
 * Oct: Patrick and Bruno plan re-engineering and retraining of OrcaHello system.
 * Sep: Microsoft hackathon (9/16-18) deploys OrcaHello (AI for detection of orca calls) on all current nodes and improves both documentation/onboarding and process for retraining. UW-led Distributed Acoustic Sensing (DAS) project prepares for first experiments in Puget Sound. Bret Nestor creates [SRKW-DORI](https://huggingface.co/DORI-SRKW). Orcasound shifts from Slack to [Zulip](https://orcasound.zulipchat.com/) and makes #bioacoustics-analysis and #ai4orcas-orcahello channels public (web-readable without an account).
