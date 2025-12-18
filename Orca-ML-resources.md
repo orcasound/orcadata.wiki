@@ -30,7 +30,7 @@ A roughly-chronological list of open efforts to develop orca-related machine lea
     * Dec & Jan hackathons: Subarno-led ML (all orca signals)
   * Microsoft 2019-2020 hackathon contributions
     * Pod.Cast group
-      * [Pod.Cast wiki page](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive))
+      * [Pod.Cast wiki page](https://github.com/orcasound/orcadata/wiki/Pod.Cast-data-archive)
       * [orcalabel-podcast Github repo](https://github.com/orcasound/orcalabel-podcast)
     * OrcaHello group (with David Bain of Orca Conservancy)
       * [Ilya's contribution](https://github.com/Ilya-Muromets/OrcaML)
