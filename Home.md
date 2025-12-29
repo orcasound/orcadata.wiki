@@ -2,15 +2,18 @@
 
 This is a place to share and collaborate, especially regarding bioacoustic analysis of real-time and archived audio data related to the [Orcasound open source project](http://www.orcasound.net/support/#hack). Here you can learn more about Orcasound: machine learning resources related to orcas ([training sets](https://github.com/orcasound/orcadata/wiki/Orca-training-data) | [test sets](https://github.com/orcasound/orcadata/wiki/Orca-test-data)) and [access to Orcasound data](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI) -- both archived training and testing data, and real-time audio streams. You may also be interested in the synopses of projects that leverage these open data at [ai4orcas.net](https://ai4orcas.net).
 
-## Data Resources
+## Quick links
 * Shared [Google sheet of Orcasound bioacoustic bouts with prioritized annotation candidates](https://docs.google.com/spreadsheets/d/1Js1CgbmK0Vbe3m0DfiFim1BE4lXMzC75S7GN-7QEE7Y/edit#gid=0)
 * Most labeled data are located within the Orcasound Acoustic Sandbox bucket on AWS S3. To see how to access those resources via AWS CLI, check [this page](https://github.com/orcasound/orcadata/wiki/Data-access-via-AWS-CLI).
 * To learn about _**training data**_ for killer whales, check out the [Orca training data](https://github.com/orcasound/orcadata/wiki/Orca-training-data).
-* To access about _**testing data**_ for killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
+* To access _**testing data**_ for killer whales, check out the [Orca testing data](https://github.com/orcasound/orcadata/wiki/Orca-test-data).
 
 ## Most-recent progress
 
 **2025**
+* Q4: Scott initiates discussion of humpback signal nomenclature to distinguish song from non-song signals; beta-testing of John Ford's coming catalogue of Bigg's (west coast transient) calls [to be published in 2026]; Skander provides [bout UI](https://live.orcasound.net/bouts) with a new Export function.
+* Q3: Patrick Pastore and Bruno pioneer new scheme to retrain and evaluate the OrcaHello model within the new [orca-ml repo](https://github.com/orcasound/orca-ml). During the 2025 Microsoft hackathon, Dave Thaler, Michelle Yang, and Sophia Yang lead volunteer hackers and Scott in reducing monthly Azure costs and improving the dev-ops -- how the OrcaHello model is managed at each Orcasound network node.
+* Q2: Peter launches the new [salishsea.io web app](https://salishsea.io) that maps and links to Orcasound nodes, providing sighting context for bioacoustic bouts from Orca Network, iNaturalist, & the Whale Alert mobile app in real-time -- and from [HappyWhale.com](https://happywhale.com) in retrospect. 
 * Apr: Beta launch of Orcasound user accounts to provide (optional) attribution for listening, labeling, and moderation effort.
 * Mar: Beta launch of bout UI within Orcasound web app for defining start/end times of acoustic events in 3 categories: whale, vessel, other. The plan is to strengthen labels within each event through collaborative annotation tools like MAIPL.
 * Feb: Patrick and Bruno continue re-engineering and retraining of the OrcaHello real time inference system. Carsen and Dipti begin planning for echolocation labeling effort and eventual development of a click detector for Orcasound (starting with SRKWs, but possibly including Bigg's orcas).
