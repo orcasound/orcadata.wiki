@@ -10,6 +10,9 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 ## Most-recent progress
 
+**2026**
+* Q1: [On Feb 10 Bret Nestor et al. publish](https://arxiv.org/abs/2602.09295) a curated data set (aggregating ONC, SanctSound, OOI, Orcasound, DCLDE-2026) with annotations from a new multi-class Whisper-lite model. [On Jan 18 Kait Palmer et al. publish](https://onlinelibrary.wiley.com/doi/10.1111/mms.70126) a new [multi-class killer whale ecotype model](https://github.com/JPalmerK/KillerWhaleAcousticClassification) based on BirdNet and trained on HALLO and Orcasound data. 
+
 **2025**
 * Q4: Scott initiates discussion of humpback signal nomenclature to distinguish song from non-song signals; beta-testing of John Ford's coming catalogue of Bigg's (west coast transient) calls [to be published in 2026]; Skander provides [bout UI](https://live.orcasound.net/bouts) with a new Export function.
 * Q3: Patrick Pastore and Bruno pioneer new scheme to retrain and evaluate the OrcaHello model within the new [orca-ml repo](https://github.com/orcasound/orca-ml). During the 2025 Microsoft hackathon, Dave Thaler, Michelle Yang, and Sophia Yang lead volunteer hackers and Scott in reducing monthly Azure costs and improving the dev-ops -- how the OrcaHello model is managed at each Orcasound network node.
