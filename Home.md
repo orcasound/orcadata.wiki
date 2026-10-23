@@ -12,6 +12,9 @@ This is a place to share and collaborate, especially regarding bioacoustic analy
 
 **2026**
 * Q1: [On Feb 10 Bret Nestor et al. publish](https://arxiv.org/abs/2602.09295) a curated data set (aggregating ONC, SanctSound, OOI, Orcasound, DCLDE-2026) with annotations from a [new multi-class Whisper-lite model](https://huggingface.co/DORI-SRKW). [On Jan 18 Kait Palmer et al. publish](https://onlinelibrary.wiley.com/doi/10.1111/mms.70126) a new [multi-class killer whale ecotype model](https://github.com/JPalmerK/KillerWhaleAcousticClassification) based on BirdNet and trained on HALLO and Orcasound data. 
+* Q2: The Microsoft hackathon team, led by Dave Thaler and David Bain, began testing a new multi-class model, [PODS-AI](https://github.com/orcasound/pods-ai), against Orcahello binary SRKW call classifier. Akash Mahajan [refactors OrcaHello code](https://orcasound.zulipchat.com/#narrow/channel/457425-ai4orcas-orcahello/topic/OrcaHello.20Inference.20v2.2Ex/near/580768806), reducing false positive rate by 40-70% and achieving 2-4x-cheaper inference.
+* Q3: David Bain and Isabelle Brandicourt continue to moderate detections by both OrcaHello and PODS-AI. Orcasound volunteers begin assessing DCLDE train/test data set, and formulating more-advanced multi-class approaches, developing models that may be deployed on "wild" data streams...
+
 
 **2025**
 * Q4: Scott initiates discussion of humpback signal nomenclature to distinguish song from non-song signals; beta-testing of John Ford's coming catalogue of Bigg's (west coast transient) calls [to be published in 2026]; Skander provides [bout UI](https://live.orcasound.net/bouts) with a new Export function.
